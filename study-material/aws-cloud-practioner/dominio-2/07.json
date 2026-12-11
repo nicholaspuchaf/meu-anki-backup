@@ -1,0 +1,215 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "O sentido de serverless",
+      "prompt": "No AWS Lambda, por que serverless não significa que os servidores deixaram de existir?",
+      "answer": "Significa que o cliente não precisa provisionar e administrar os servidores da função. A AWS opera essa infraestrutura; o cliente ainda desenvolve e configura o workload.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Abaixo do código",
+      "prompt": "Em uma função Lambda com managed runtime, quem administra o sistema operacional subjacente ao ambiente gerenciado?",
+      "answer": "A AWS. Esse OS pertence à infraestrutura do serviço, diferentemente do código e das bibliotecas que o cliente entrega com a função.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Um runtime com atualização automática",
+      "prompt": "Para uma função Lambda em managed runtime suportado com modo Auto, quem aplica as atualizações do runtime?",
+      "answer": "A AWS publica e aplica essas atualizações. Isso não atualiza automaticamente o código nem as dependências que o cliente incluiu no pacote da função.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Quando atualizar a função importa",
+      "prompt": "Em um managed runtime do Lambda configurado com Function update, o runtime recebe novas versões se a função nunca é atualizada?",
+      "answer": "Não por esse mecanismo. O cliente precisa atualizar a função regularmente para que o Lambda aplique a atualização de runtime nesse modo; a configuração altera a divisão operacional.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma versão fixada",
+      "prompt": "Quem deve selecionar uma versão atualizada do managed runtime de uma função Lambda configurada em modo Manual?",
+      "answer": "O cliente. Nesse modo, a AWS publica versões, mas a escolha da versão usada pela função não acompanha automaticamente as atualizações; é necessário acompanhar a configuração.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma imagem de função",
+      "prompt": "Uma função Lambda usa container image baseada em uma imagem AWS que recebeu correções. O que o cliente precisa fazer para incorporar essas correções?",
+      "answer": "Reconstruir a imagem da função a partir da base atualizada e fazer novo deploy. Publicar uma imagem base corrigida não substitui automaticamente a imagem já implantada pelo cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Lógica da função",
+      "prompt": "Quem corrige uma função Lambda que permite consultar registros de outro usuário por erro de autorização no código?",
+      "answer": "O cliente. A segurança da lógica da função continua sob seu controle, mesmo com a infraestrutura gerenciada pela AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Biblioteca do pacote",
+      "prompt": "Uma biblioteca incluída pelo cliente no pacote Lambda recebeu uma correção de segurança. Quem deve atualizar o pacote?",
+      "answer": "O cliente deve atualizar a dependência, testar e implantar o pacote corrigido. A biblioteca empacotada não é corrigida automaticamente por uma atualização do OS da plataforma.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Permissões para executar",
+      "prompt": "Uma função Lambda precisa gravar em uma única tabela. Quem deve limitar as permissões da execution role?",
+      "answer": "O cliente. A execution role representa os acessos do código aos serviços; limitar seu alcance evita que uma função comprometida tenha privilégios desnecessários.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "A configuração também é trabalho",
+      "prompt": "Uma função Lambda tem opções de execução ou integração configuradas de maneira insegura. Quem deve revisar essas escolhas?",
+      "answer": "O cliente. O serviço administra a infraestrutura, mas as configurações da função e das integrações são decisões de uso sob controle do cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Segredos da função",
+      "prompt": "Por que copiar uma senha de produção para o código-fonte de uma função Lambda continua sendo um problema do cliente?",
+      "answer": "Porque ele controla o código e a exposição de seus segredos. Deve usar um mecanismo apropriado de gerenciamento de segredos e restringir acesso às configurações e variáveis que contenham informações sensíveis.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "O que mudou com serverless?",
+      "prompt": "Ao mover uma aplicação de EC2 para Lambda, qual tarefa operacional é delegada, e qual tarefa ligada ao código permanece?",
+      "answer": "A administração dos servidores e do OS subjacente é delegada à AWS. A correção do código e das dependências entregues com a função permanece com o cliente, pois ele continua controlando esse conteúdo.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Uma afirmação ampla demais",
+      "prompt": "Encontre o erro: «A AWS mantém o runtime do Lambda; portanto toda biblioteca usada pela minha função já está protegida e atualizada.»",
+      "answer": "O gerenciamento do runtime não implica atualizar as dependências empacotadas pelo cliente. Ele continua responsável por identificar, atualizar e implantar as bibliotecas que entrega com a função.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-7",
+        "lambda"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/7. Responsabilidade compartilhada no AWS Lambda"
+      ]
+    }
+  ]
+}

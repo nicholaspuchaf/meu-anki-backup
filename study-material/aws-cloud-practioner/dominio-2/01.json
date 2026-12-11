@@ -1,0 +1,135 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "Um modelo para dividir tarefas",
+      "prompt": "O que o AWS Shared Responsibility Model define para uma aplicação na nuvem?",
+      "answer": "Define quais tarefas de segurança cabem à AWS e ao cliente. A divisão depende do serviço: a AWS protege a infraestrutura que opera e o cliente protege e configura aquilo que controla.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-1",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/1. Fundamentos do modelo de responsabilidade compartilhada"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Por que dividir a segurança?",
+      "prompt": "Por que o AWS Shared Responsibility Model não atribui toda a segurança a uma única parte?",
+      "answer": "AWS e cliente controlam camadas diferentes. A AWS opera a infraestrutura; o cliente conhece seus dados, usuários e aplicações e precisa protegê-los conforme suas necessidades.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-1",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/1. Fundamentos do modelo de responsabilidade compartilhada"
+      ]
+    },
+    {
+      "templateId": "cloze",
+      "title": "As duas perspectivas",
+      "prompt": "No modelo AWS, proteger um data center é Security {{c1::OF}} the Cloud; configurar as permissões da aplicação é Security {{c2::IN}} the Cloud.",
+      "answer": "OF trata da infraestrutura operada pela AWS; IN trata do uso seguro dos recursos pelo cliente. Não confunda quem fornece uma ferramenta de segurança com quem configura seu uso.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-1",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/1. Fundamentos do modelo de responsabilidade compartilhada"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Infraestrutura e utilização",
+      "prompt": "Qual é a diferença entre proteger a infraestrutura AWS e proteger os recursos usados por uma empresa?",
+      "answer": "Proteger a infraestrutura envolve as camadas que sustentam os serviços, como instalações e hardware. Proteger os recursos usados envolve escolhas do cliente, como acesso aos dados e configurações da aplicação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-1",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/1. Fundamentos do modelo de responsabilidade compartilhada"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "A conta não se protege sozinha",
+      "prompt": "Encontre o erro: «Como os servidores pertencem à AWS, a empresa não precisa revisar as permissões dos próprios usuários.»",
+      "answer": "A propriedade dos servidores não transfere a administração dos acessos do cliente. A empresa continua responsável por conceder e revisar permissões adequadas aos seus usuários.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-1",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/1. Fundamentos do modelo de responsabilidade compartilhada"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Operação delegada",
+      "prompt": "Como um serviço gerenciado pode reduzir a carga operacional sem eliminar as responsabilidades do cliente?",
+      "answer": "Ele transfere tarefas de infraestrutura para a AWS, permitindo ao cliente focar no que controla. Por exemplo, delegar manutenção do sistema operacional não delega a escolha de quem pode ler os dados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-1",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/1. Fundamentos do modelo de responsabilidade compartilhada"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Segurança e obrigações",
+      "prompt": "Por que o Shared Responsibility Model é relevante tanto para segurança quanto para conformidade?",
+      "answer": "Ele ajuda a identificar quem implementa cada controle e quais evidências são necessárias. Cumprir requisitos de conformidade exige verificar também os controles e processos sob responsabilidade do cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-1",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/1. Fundamentos do modelo de responsabilidade compartilhada"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Troca de serviço",
+      "prompt": "Ao substituir uma máquina virtual por um serviço mais gerenciado, qual pergunta permite revisar corretamente o modelo de responsabilidade?",
+      "answer": "Quais camadas passaram a ser operadas pelo provedor e quais configurações, dados e aplicações continuam sob nosso controle? A divisão acompanha o serviço e sua modalidade, não apenas o fato de estar na nuvem.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-1",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/1. Fundamentos do modelo de responsabilidade compartilhada"
+      ]
+    }
+  ]
+}

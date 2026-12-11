@@ -1,0 +1,581 @@
+{
+  "source": "https://docs.aws.amazon.com/pt_br/wellarchitected/latest/security-pillar/shared-responsibility.html",
+  "checkedAt": "2026-10-27",
+  "packet": "flashcards.json",
+  "noteCount": 64,
+  "reviewCardCount": 65,
+  "foundations": [
+    {
+      "position": 1,
+      "title": "As duas camadas",
+      "topic": "conceitos",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "position": 2,
+      "title": "O serviço muda a divisão",
+      "topic": "conceitos",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Duas camadas de sistema operacional",
+      "topic": "ec2",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Controles herdados",
+      "topic": "controles",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Um controle em camadas distintas",
+      "topic": "controles",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Quem configura o quê?",
+      "topic": "controles",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Treinamento de segurança",
+      "topic": "controles",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Uma exigência da aplicação",
+      "topic": "controles",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Preparar um patch gerenciado",
+      "topic": "manutencao",
+      "sources": [
+        "https://docs.aws.amazon.com/pt_br/wellarchitected/latest/security-pillar/shared-responsibility.html"
+      ]
+    },
+    {
+      "position": 10,
+      "title": "A manutenção exige uma ação",
+      "topic": "manutencao",
+      "sources": [
+        "https://docs.aws.amazon.com/pt_br/wellarchitected/latest/security-pillar/shared-responsibility.html"
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Patches transparentes",
+      "topic": "manutencao",
+      "sources": [
+        "https://docs.aws.amazon.com/pt_br/wellarchitected/latest/security-pillar/shared-responsibility.html"
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Consultar a regra específica",
+      "topic": "manutencao",
+      "sources": [
+        "https://docs.aws.amazon.com/pt_br/wellarchitected/latest/security-pillar/shared-responsibility.html"
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Evidência e conformidade",
+      "topic": "conformidade",
+      "sources": [
+        "https://docs.aws.amazon.com/whitepapers/latest/aws-risk-and-compliance/shared-responsibility-model.html"
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Rótulos não bastam",
+      "topic": "classificacao",
+      "sources": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "number": 1,
+      "service": "Amazon EC2",
+      "category": "Computação",
+      "position": 15,
+      "sources": [
+        "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html",
+        "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security.html"
+      ]
+    },
+    {
+      "number": 2,
+      "service": "AWS Lambda",
+      "category": "Computação",
+      "position": 16,
+      "sources": [
+        "https://docs.aws.amazon.com/lambda/latest/dg/runtime-management-shared.html",
+        "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"
+      ]
+    },
+    {
+      "number": 3,
+      "service": "Amazon ECS",
+      "category": "Computação",
+      "position": 17,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/security-shared-model.html",
+        "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html"
+      ]
+    },
+    {
+      "number": 4,
+      "service": "Amazon EKS",
+      "category": "Computação",
+      "position": 18,
+      "sources": [
+        "https://docs.aws.amazon.com/eks/latest/best-practices/security.html",
+        "https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html",
+        "https://docs.aws.amazon.com/eks/latest/userguide/automode.html"
+      ]
+    },
+    {
+      "number": 5,
+      "service": "AWS Fargate",
+      "category": "Computação",
+      "position": 19,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html"
+      ]
+    },
+    {
+      "number": 6,
+      "service": "Amazon Lightsail",
+      "category": "Computação",
+      "position": 20,
+      "sources": [
+        "https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html",
+        "https://docs.aws.amazon.com/en_en/lightsail/latest/userguide/amazon-lightsail-update-management.html"
+      ]
+    },
+    {
+      "number": 7,
+      "service": "AWS Elastic Beanstalk",
+      "category": "Computação",
+      "position": 21,
+      "sources": [
+        "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/platforms-shared-responsibility.html",
+        "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html"
+      ]
+    },
+    {
+      "number": 8,
+      "service": "Amazon EC2 Auto Scaling",
+      "category": "Computação",
+      "position": 22,
+      "sources": [
+        "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html"
+      ]
+    },
+    {
+      "number": 9,
+      "service": "Amazon ECR",
+      "category": "Computação",
+      "position": 23,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html"
+      ]
+    },
+    {
+      "number": 10,
+      "service": "AWS Batch",
+      "category": "Computação",
+      "position": 24,
+      "sources": [
+        "https://docs.aws.amazon.com/batch/latest/userguide/what-is-batch.html"
+      ]
+    },
+    {
+      "number": 11,
+      "service": "Amazon S3",
+      "category": "Armazenamento",
+      "position": 25,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html"
+      ]
+    },
+    {
+      "number": 12,
+      "service": "Amazon EBS",
+      "category": "Armazenamento",
+      "position": 26,
+      "sources": [
+        "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html"
+      ]
+    },
+    {
+      "number": 13,
+      "service": "Amazon EFS",
+      "category": "Armazenamento",
+      "position": 27,
+      "sources": [
+        "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html"
+      ]
+    },
+    {
+      "number": 14,
+      "service": "Amazon S3 Glacier",
+      "category": "Armazenamento",
+      "position": 28,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html"
+      ]
+    },
+    {
+      "number": 15,
+      "service": "AWS Storage Gateway",
+      "category": "Armazenamento",
+      "position": 29,
+      "sources": [
+        "https://docs.aws.amazon.com/storagegateway/latest/vgw/WhatIsStorageGateway.html"
+      ]
+    },
+    {
+      "number": 16,
+      "service": "AWS Backup",
+      "category": "Armazenamento",
+      "position": 30,
+      "sources": [
+        "https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html"
+      ]
+    },
+    {
+      "number": 17,
+      "service": "Amazon FSx",
+      "category": "Armazenamento",
+      "position": 31,
+      "sources": [
+        "https://docs.aws.amazon.com/fsx/latest/WindowsGuide/what-is.html"
+      ]
+    },
+    {
+      "number": 18,
+      "service": "Amazon RDS",
+      "category": "Bancos de dados",
+      "position": 32,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html"
+      ]
+    },
+    {
+      "number": 19,
+      "service": "Amazon Aurora",
+      "category": "Bancos de dados",
+      "position": 33,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html"
+      ]
+    },
+    {
+      "number": 20,
+      "service": "Amazon DynamoDB",
+      "category": "Bancos de dados",
+      "position": 34,
+      "sources": [
+        "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html"
+      ]
+    },
+    {
+      "number": 21,
+      "service": "Amazon ElastiCache",
+      "category": "Bancos de dados",
+      "position": 35,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html"
+      ]
+    },
+    {
+      "number": 22,
+      "service": "Amazon Redshift",
+      "category": "Bancos de dados",
+      "position": 36,
+      "sources": [
+        "https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html"
+      ]
+    },
+    {
+      "number": 23,
+      "service": "Amazon DocumentDB",
+      "category": "Bancos de dados",
+      "position": 37,
+      "sources": [
+        "https://docs.aws.amazon.com/documentdb/latest/devguide/what-is.html"
+      ]
+    },
+    {
+      "number": 24,
+      "service": "Amazon Neptune",
+      "category": "Bancos de dados",
+      "position": 38,
+      "sources": [
+        "https://docs.aws.amazon.com/neptune/latest/userguide/intro.html"
+      ]
+    },
+    {
+      "number": 25,
+      "service": "Amazon MemoryDB",
+      "category": "Bancos de dados",
+      "position": 39,
+      "sources": [
+        "https://docs.aws.amazon.com/memorydb/latest/devguide/what-is-memorydb.html"
+      ]
+    },
+    {
+      "number": 26,
+      "service": "Amazon VPC",
+      "category": "Redes e distribuição",
+      "position": 40,
+      "sources": [
+        "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+      ]
+    },
+    {
+      "number": 27,
+      "service": "Amazon Route 53",
+      "category": "Redes e distribuição",
+      "position": 41,
+      "sources": [
+        "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html"
+      ]
+    },
+    {
+      "number": 28,
+      "service": "Amazon CloudFront",
+      "category": "Redes e distribuição",
+      "position": 42,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html"
+      ]
+    },
+    {
+      "number": 29,
+      "service": "Elastic Load Balancing",
+      "category": "Redes e distribuição",
+      "position": 43,
+      "sources": [
+        "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html"
+      ]
+    },
+    {
+      "number": 30,
+      "service": "Amazon API Gateway",
+      "category": "Redes e distribuição",
+      "position": 44,
+      "sources": [
+        "https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html"
+      ]
+    },
+    {
+      "number": 31,
+      "service": "AWS Direct Connect",
+      "category": "Redes e distribuição",
+      "position": 45,
+      "sources": [
+        "https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html"
+      ]
+    },
+    {
+      "number": 32,
+      "service": "AWS Site-to-Site VPN",
+      "category": "Redes e distribuição",
+      "position": 46,
+      "sources": [
+        "https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html"
+      ]
+    },
+    {
+      "number": 33,
+      "service": "AWS Transit Gateway",
+      "category": "Redes e distribuição",
+      "position": 47,
+      "sources": [
+        "https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html"
+      ]
+    },
+    {
+      "number": 34,
+      "service": "AWS Global Accelerator",
+      "category": "Redes e distribuição",
+      "position": 48,
+      "sources": [
+        "https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html"
+      ]
+    },
+    {
+      "number": 35,
+      "service": "AWS IAM",
+      "category": "Segurança e identidade",
+      "position": 49,
+      "sources": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html"
+      ]
+    },
+    {
+      "number": 36,
+      "service": "AWS KMS",
+      "category": "Segurança e identidade",
+      "position": 50,
+      "sources": [
+        "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+      ]
+    },
+    {
+      "number": 37,
+      "service": "AWS WAF",
+      "category": "Segurança e identidade",
+      "position": 51,
+      "sources": [
+        "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+      ]
+    },
+    {
+      "number": 38,
+      "service": "AWS Shield",
+      "category": "Segurança e identidade",
+      "position": 52,
+      "sources": [
+        "https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html"
+      ]
+    },
+    {
+      "number": 39,
+      "service": "Amazon GuardDuty",
+      "category": "Segurança e identidade",
+      "position": 53,
+      "sources": [
+        "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html"
+      ]
+    },
+    {
+      "number": 40,
+      "service": "Amazon Inspector",
+      "category": "Segurança e identidade",
+      "position": 54,
+      "sources": [
+        "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html"
+      ]
+    },
+    {
+      "number": 41,
+      "service": "AWS Secrets Manager",
+      "category": "Segurança e identidade",
+      "position": 55,
+      "sources": [
+        "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html"
+      ]
+    },
+    {
+      "number": 42,
+      "service": "Amazon Cognito",
+      "category": "Segurança e identidade",
+      "position": 56,
+      "sources": [
+        "https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html"
+      ]
+    },
+    {
+      "number": 43,
+      "service": "Amazon CloudWatch",
+      "category": "Monitoramento e governança",
+      "position": 57,
+      "sources": [
+        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html"
+      ]
+    },
+    {
+      "number": 44,
+      "service": "AWS CloudTrail",
+      "category": "Monitoramento e governança",
+      "position": 58,
+      "sources": [
+        "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html"
+      ]
+    },
+    {
+      "number": 45,
+      "service": "AWS Config",
+      "category": "Monitoramento e governança",
+      "position": 59,
+      "sources": [
+        "https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html"
+      ]
+    },
+    {
+      "number": 46,
+      "service": "AWS Organizations",
+      "category": "Monitoramento e governança",
+      "position": 60,
+      "sources": [
+        "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html",
+        "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html"
+      ]
+    },
+    {
+      "number": 47,
+      "service": "AWS Systems Manager",
+      "category": "Monitoramento e governança",
+      "position": 61,
+      "sources": [
+        "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html"
+      ]
+    },
+    {
+      "number": 48,
+      "service": "Amazon SQS",
+      "category": "Integração e mensageria",
+      "position": 62,
+      "sources": [
+        "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
+      ]
+    },
+    {
+      "number": 49,
+      "service": "Amazon SNS",
+      "category": "Integração e mensageria",
+      "position": 63,
+      "sources": [
+        "https://docs.aws.amazon.com/sns/latest/dg/welcome.html"
+      ]
+    },
+    {
+      "number": 50,
+      "service": "Amazon EventBridge",
+      "category": "Integração e mensageria",
+      "position": 64,
+      "sources": [
+        "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html"
+      ]
+    }
+  ]
+}

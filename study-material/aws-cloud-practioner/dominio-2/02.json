@@ -1,0 +1,119 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "Uma visita ao data center",
+      "prompt": "Quem controla o acesso físico às instalações que hospedam os serviços AWS?",
+      "answer": "A AWS. A segurança física e os controles de entrada fazem parte da proteção da infraestrutura que o provedor opera.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-2",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/2. Responsabilidades exclusivas da AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Falha em uma peça",
+      "prompt": "Um componente de hardware de um host AWS precisa de substituição. De quem é essa tarefa?",
+      "answer": "Da AWS. A manutenção dos servidores físicos e de seus componentes pertence à camada de infraestrutura, que o cliente não administra.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-2",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/2. Responsabilidades exclusivas da AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Rede física ou regra lógica?",
+      "prompt": "Quem protege a infraestrutura da rede global AWS, independentemente das regras de rede que o cliente configura?",
+      "answer": "A AWS protege essa infraestrutura. Regras lógicas do cliente, como Security Groups, pertencem a outra camada e continuam sob controle do cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-2",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/2. Responsabilidades exclusivas da AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Region e Availability Zone",
+      "prompt": "A proteção física da infraestrutura de uma AWS Region e de suas Availability Zones pertence a quem?",
+      "answer": "À AWS. Regions e Availability Zones são sustentadas por instalações, redes e hardware operados pelo provedor, mesmo quando o cliente escolhe onde implantar seus recursos.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-2",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/2. Responsabilidades exclusivas da AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "A camada entre host e instância",
+      "prompt": "Quem corrige uma vulnerabilidade no hypervisor utilizado pela infraestrutura do Amazon EC2?",
+      "answer": "A AWS. O hypervisor é parte da camada de virtualização gerenciada pelo provedor, abaixo do sistema operacional convidado controlado pelo cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-2",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/2. Responsabilidades exclusivas da AWS"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Dois sistemas operacionais",
+      "prompt": "Encontre o erro: «O cliente precisa atualizar o sistema operacional do host físico que executa sua instância Amazon EC2.»",
+      "answer": "O cliente atualiza o guest operating system da instância. O sistema operacional do host físico e a infraestrutura subjacente são operados e atualizados pela AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-2",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/2. Responsabilidades exclusivas da AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Infraestrutura e aplicação",
+      "prompt": "Se a AWS opera a infraestrutura, ela passa a garantir que o código de uma aplicação do cliente estará sempre disponível?",
+      "answer": "Não. A AWS responde pela infraestrutura e pelos compromissos do serviço; a disponibilidade da aplicação também depende de código, configuração e arquitetura sob controle do cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-2",
+        "fundamentos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/2. Responsabilidades exclusivas da AWS"
+      ]
+    }
+  ]
+}

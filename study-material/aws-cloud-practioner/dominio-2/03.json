@@ -1,0 +1,231 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "Quem conhece os dados?",
+      "prompt": "Quem deve decidir quais dados da empresa são confidenciais e quais controles eles exigem?",
+      "answer": "O cliente. A classificação depende da sensibilidade dos dados e das obrigações do negócio; o provedor não substitui essa análise.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Permissões de trabalho",
+      "prompt": "Quem define os acessos dos usuários e workloads de uma empresa usando AWS Identity and Access Management (IAM)?",
+      "answer": "O cliente. A AWS fornece o IAM, mas a empresa define quem pode realizar quais ações sobre seus recursos.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Acesso suficiente",
+      "prompt": "Uma equipe só precisa consultar relatórios. Por que conceder acesso administrativo viola o princípio de least privilege?",
+      "answer": "Porque concede ações além das necessárias à tarefa. O cliente deve limitar permissões ao trabalho exigido, reduzindo o impacto de erros ou credenciais comprometidas.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma credencial vazou",
+      "prompt": "Quem deve proteger e revogar uma access key do cliente exposta em um repositório de código?",
+      "answer": "O cliente. A credencial representa sua identidade e pode autorizar acesso aos seus recursos; expô-la exige revogação e análise de uso indevido.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "A identidade mais poderosa",
+      "prompt": "Por que a empresa deve proteger o AWS account root user e evitar usá-lo nas atividades diárias?",
+      "answer": "Porque essa identidade possui privilégios amplos na conta. Sua proteção e seu uso restrito reduzem o risco de comprometimento de operações críticas.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "cloze",
+      "title": "Além da senha",
+      "prompt": "Para reduzir o risco de acesso com uma senha roubada, o cliente configura {{c1::multi-factor authentication (MFA)}} para as identidades apropriadas.",
+      "answer": "MFA exige um fator adicional de autenticação. A empresa administra a proteção das próprias identidades; fornecer o serviço não faz a AWS escolher sua configuração de acesso.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma porta aberta",
+      "prompt": "Quem deve revisar um Security Group do cliente que permite conexões de qualquer origem a uma porta administrativa?",
+      "answer": "O cliente. Ele define as regras de acesso aos recursos; proteger a rede física não corrige automaticamente uma regra lógica excessivamente permissiva.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "O código que a empresa escreveu",
+      "prompt": "Quem deve corrigir uma falha de autorização no código desenvolvido pelo cliente, mesmo quando ele roda em um serviço gerenciado?",
+      "answer": "O cliente. Gerenciar a infraestrutura não transfere a responsabilidade pelo comportamento do código da aplicação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Configuração insegura",
+      "prompt": "Uma aplicação do cliente foi implantada com modo de depuração que expõe informações sensíveis. Quem deve corrigir essa configuração?",
+      "answer": "O cliente. As opções da aplicação pertencem à camada que ele controla e podem expor dados mesmo em infraestrutura protegida.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Criptografia e controle",
+      "prompt": "A AWS oferece criptografia. Quem deve escolher as opções e administrar as permissões das chaves sob controle do cliente?",
+      "answer": "O cliente, conforme os requisitos do uso. A AWS fornece e opera os mecanismos do serviço; isso não substitui decisões do cliente sobre acesso, configuração e chaves que ele controla.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "O que recuperar?",
+      "prompt": "Quem deve definir a política de backup e recuperação de uma aplicação, mesmo quando o serviço executa backups automaticamente?",
+      "answer": "O cliente. Ele define o que precisa recuperar e em quais condições; a execução automatizada do backup não determina as necessidades de recuperação do negócio.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Os dados têm regras",
+      "prompt": "Quem deve verificar os requisitos legais e regulatórios aplicáveis aos dados e à aplicação da empresa?",
+      "answer": "O cliente. A conformidade do provedor não identifica automaticamente todas as obrigações específicas da organização e de seus dados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Delegar a operação",
+      "prompt": "Encontre o erro: «Contratar um serviço gerenciado transfere à AWS a decisão de quais usuários da empresa podem acessar dados confidenciais.»",
+      "answer": "A decisão continua com o cliente. O serviço pode gerenciar componentes técnicos, mas a empresa define as permissões e protege seus próprios dados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Decisão de armazenamento",
+      "prompt": "Uma empresa escolhe armazenar dados pessoais em um serviço AWS. Que responsabilidade continua existindo antes de liberar o acesso aos usuários?",
+      "answer": "Definir e aplicar quem pode acessar esses dados segundo sua sensibilidade e obrigações aplicáveis. A disponibilidade do armazenamento não torna todos os acessos apropriados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-3",
+        "cliente"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/3. Responsabilidades exclusivas do cliente"
+      ]
+    }
+  ]
+}

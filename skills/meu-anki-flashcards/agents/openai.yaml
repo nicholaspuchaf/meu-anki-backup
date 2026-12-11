@@ -1,0 +1,11 @@
+interface:
+  display_name: "Meu Anki · Criar flashcards"
+  short_description: "Flashcards úteis com os templates reais do app"
+  default_prompt: "Use $meu-anki-flashcards para transformar este material em cartões objetivos, variados e compatíveis com meu aplicativo."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "meu-anki"
+      description: "Consulta os templates atuais e valida arquivos de flashcards sem alterar a biblioteca."
+policy:
+  allow_implicit_invocation: true

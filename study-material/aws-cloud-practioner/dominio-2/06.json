@@ -1,0 +1,183 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "Delegar a operação do banco",
+      "prompt": "Qual diferença operacional central existe entre instalar um banco em EC2 e usar Amazon RDS convencional, sem RDS Custom?",
+      "answer": "No EC2, o cliente administra o guest OS e o banco instalado. No RDS convencional, a AWS assume o OS subjacente e tarefas gerenciadas de manutenção, enquanto o cliente conserva decisões sobre dados e acesso.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "A plataforma do RDS",
+      "prompt": "Em uma instância Amazon RDS convencional, quem mantém o hardware e o sistema operacional subjacente?",
+      "answer": "A AWS. Essas camadas integram a plataforma gerenciada do serviço; o cliente não administra o guest OS como faria em uma instalação própria no EC2.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Manutenção com condições",
+      "prompt": "Encontre o erro: «Usar RDS significa que qualquer atualização acontece automaticamente, sem configurações ou decisões do cliente.»",
+      "answer": "A AWS executa a manutenção gerenciada, mas aplicação e momento das mudanças dependem do tipo de atualização, da modalidade e das configurações. O cliente precisa acompanhar versões, compatibilidade e manutenção aplicável.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Modalidade importa",
+      "prompt": "Uma questão sobre patches diz apenas «Amazon RDS». Que informação adicional pode ser necessária antes de atribuir todas as tarefas operacionais?",
+      "answer": "A modalidade e a camada em questão, por exemplo RDS convencional ou RDS Custom, além do mecanismo e do tipo de atualização. O nível de controle concedido ao cliente pode mudar a divisão.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Dentro do banco",
+      "prompt": "Quem define quais usuários do banco podem consultar os dados confidenciais armazenados no Amazon RDS?",
+      "answer": "O cliente. A operação gerenciada do banco não determina quais pessoas ou aplicações da organização devem ter acesso aos dados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Conexão ao RDS",
+      "prompt": "Uma aplicação consegue autenticar no banco RDS, mas a empresa também precisa limitar de quais redes as conexões podem vir. Quem configura essa restrição?",
+      "answer": "O cliente, usando as configurações de rede e Security Groups pertinentes. Credenciais do banco e controle de conectividade são camadas diferentes que ele precisa configurar.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Criptografia no banco",
+      "prompt": "A empresa tem requisitos específicos de criptografia para seus dados no RDS. Quem deve verificar a configuração e os acessos às chaves que controla?",
+      "answer": "O cliente. O RDS disponibiliza mecanismos de proteção, mas a escolha e a verificação das opções devem atender aos requisitos da empresa.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Reter por quanto tempo?",
+      "prompt": "Em um RDS com automated backups habilitados, quem define a retenção necessária para o negócio?",
+      "answer": "O cliente configura a política e a retenção dentro das opções do serviço. A AWS executar o backup não determina por quanto tempo o negócio precisa preservá-lo.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Executar e decidir",
+      "prompt": "No Amazon RDS, por que «a AWS executa backups» não equivale a «a AWS define a política de recuperação da empresa»?",
+      "answer": "Execução é uma tarefa operacional do serviço; política é uma decisão sobre necessidades de recuperação e retenção do cliente. O cliente precisa configurar e validar se o mecanismo atende ao que deseja recuperar.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Patches: duas implantações",
+      "prompt": "Para o OS subjacente, o que muda ao migrar um banco instalado em EC2 para RDS convencional?",
+      "answer": "A manutenção do OS deixa de ser tarefa do cliente e passa à AWS. Isso não transfere automaticamente ao provedor o código, os dados ou as permissões da aplicação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Acesso indevido ao banco",
+      "prompt": "Uma pessoa acessou dados RDS porque o cliente concedeu uma permissão excessiva no banco. Quem deve corrigir essa permissão?",
+      "answer": "O cliente. A falha decorre de uma decisão de autorização sob seu controle, mesmo que a plataforma do banco seja gerenciada pela AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-6",
+        "rds"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/6. Responsabilidade compartilhada no Amazon RDS"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "A infraestrutura do S3",
+      "prompt": "Quem mantém a infraestrutura física de armazenamento usada pelo Amazon S3?",
+      "answer": "A AWS. O cliente utiliza o armazenamento como serviço e não administra seus discos, hosts ou instalações físicas.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Permissões de objetos",
+      "prompt": "Quem deve decidir quais identidades podem ler ou gravar objetos de um bucket Amazon S3 do cliente?",
+      "answer": "O cliente. Ele define e revisa as permissões sobre seus recursos; a AWS fornece mecanismos para aplicar essas decisões.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "O papel da bucket policy",
+      "prompt": "Qual responsabilidade do cliente é exercida ao revisar uma bucket policy do Amazon S3?",
+      "answer": "Definir e verificar as regras de acesso ao bucket e aos objetos. Uma política excessivamente permissiva pode expor dados sem qualquer falha na infraestrutura do S3.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Público por acidente",
+      "prompt": "Um bucket S3 contém documentos internos e teve acesso público permitido indevidamente. Que configuração o cliente precisa revisar?",
+      "answer": "As políticas e demais controles de acesso público do bucket, incluindo S3 Block Public Access quando aplicável. A exposição deriva das escolhas de acesso, não da classificação automática dos documentos pela AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Qual objeto exige proteção?",
+      "prompt": "Quem deve classificar a sensibilidade dos objetos enviados ao S3 e escolher controles coerentes com essa classificação?",
+      "answer": "O cliente. Ele conhece o conteúdo e os requisitos de uso dos dados; armazená-los no S3 não substitui sua análise de risco.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Criptografar não resolve autorização",
+      "prompt": "Encontre o erro: «Se os objetos S3 estão criptografados, não preciso revisar as permissões de leitura nem as opções de criptografia exigidas pela empresa.»",
+      "answer": "A criptografia não substitui a autorização. O cliente precisa verificar quem pode acessar os objetos e se as opções de criptografia e de acesso às chaves atendem aos seus requisitos.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma tabela sem servidor próprio",
+      "prompt": "Quem mantém os servidores e o OS subjacente de uma tabela Amazon DynamoDB?",
+      "answer": "A AWS. O DynamoDB abstrai essa infraestrutura, permitindo ao cliente utilizar o banco sem administrar seus servidores.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Os dados da tabela",
+      "prompt": "Ao utilizar DynamoDB, quem continua responsável por classificar e proteger os dados da empresa?",
+      "answer": "O cliente. O gerenciamento da plataforma do banco não transfere a decisão sobre sensibilidade, usos permitidos ou proteção dos dados da organização.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Acesso à tabela",
+      "prompt": "Uma aplicação só precisa ler uma tabela DynamoDB. Quem deve restringir sua permissão de acesso?",
+      "answer": "O cliente, configurando as políticas apropriadas. O serviço fornece o controle de acesso, mas não escolhe automaticamente o conjunto mínimo de permissões de cada aplicação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "O banco e a aplicação",
+      "prompt": "Uma aplicação que consulta DynamoDB expõe dados de outros usuários devido a um bug no código. Qual parte precisa corrigir esse bug?",
+      "answer": "O cliente. Gerenciar o DynamoDB não transfere a segurança do código da aplicação que o utiliza.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-9",
+        "s3-dynamodb"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/9. Aplicação do modelo em outros serviços AWS"
+      ]
+    }
+  ]
+}

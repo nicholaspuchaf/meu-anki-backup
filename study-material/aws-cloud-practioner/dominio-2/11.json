@@ -1,0 +1,247 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "Cenário 01 · Vulnerabilidade na instância",
+      "prompt": "Uma falha crítica foi descoberta no guest OS de uma instância EC2 administrada pela empresa. Quem é responsável por providenciar a correção dessa camada?",
+      "answer": "O cliente. O sistema operacional convidado é administrado por ele, mesmo que a infraestrutura física e o hypervisor sejam operados pela AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 02 · Equipamento físico",
+      "prompt": "Um servidor físico de um data center AWS apresentou falha. Quem é responsável pela manutenção desse equipamento?",
+      "answer": "A AWS. O equipamento físico integra a infraestrutura do provedor; a empresa continua planejando a resiliência de sua aplicação, mas não conserta o host AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 03 · Documento exposto",
+      "prompt": "Uma bucket policy criada pelo cliente permite acesso público indevido a documentos internos no S3. Quem deve corrigir essa regra?",
+      "answer": "O cliente. A causa é uma autorização definida sobre seus recursos, e não uma falha na segurança física do armazenamento.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 04 · Código de função",
+      "prompt": "Uma função Lambda retorna dados de outros usuários por falha de validação no código escrito pela empresa. Quem deve corrigir a lógica?",
+      "answer": "O cliente. Serverless delega a operação dos servidores, mas mantém com a empresa a segurança do código que ela entrega.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 05 · Privilégios excessivos",
+      "prompt": "Um usuário da empresa recebeu permissão IAM para excluir recursos que só deveria consultar. Quem deve revisar e limitar a política?",
+      "answer": "O cliente. Ele define as permissões de suas identidades e deve alinhá-las às tarefas necessárias segundo least privilege.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 06 · Virtualização",
+      "prompt": "Uma vulnerabilidade foi identificada no hypervisor da infraestrutura EC2 da AWS. A equipe da aplicação deve instalar o patch nesse hypervisor?",
+      "answer": "Não. A AWS administra essa camada e sua correção. A equipe do cliente continua responsável pelas camadas que administra acima dela, como o guest OS e o software instalado.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 07 · Credencial do banco",
+      "prompt": "Um usuário de banco RDS criado e administrado pela empresa utiliza uma senha fraca. Quem precisa corrigir essa credencial e revisar seus acessos?",
+      "answer": "O cliente. O serviço gerencia a plataforma do banco, mas a empresa administra os usuários e as credenciais que controla.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Cenário 08 · Linux desatualizado",
+      "prompt": "Encontre o erro: «Meu Linux dentro da instância EC2 está desatualizado; vou esperar a AWS atualizar o host físico para resolver.»",
+      "answer": "Atualizar o host físico não atualiza o guest OS da instância. O cliente deve corrigir o Linux que administra, pois são camadas diferentes.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 09 · Dados e IAM",
+      "prompt": "Um usuário leu dados confidenciais porque uma política IAM criada pela empresa concedeu acesso amplo demais. Qual lado do modelo deve corrigir essa causa?",
+      "answer": "O cliente, em Security IN the Cloud. Ele administra as autorizações de suas identidades e deve restringi-las ao acesso necessário.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 10 · Proteção exigida",
+      "prompt": "A aplicação da empresa transmite dados sensíveis sem a proteção em trânsito exigida por seus requisitos. Quem deve ajustar sua configuração de comunicação?",
+      "answer": "O cliente. Ele deve configurar o uso seguro da aplicação conforme seus requisitos; a proteção da infraestrutura física não torna automaticamente todas as comunicações da aplicação adequadas.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 11 · Dependência empacotada",
+      "prompt": "Uma biblioteca que a empresa incluiu no pacote de uma função Lambda tem uma vulnerabilidade. Uma atualização automática do managed runtime basta para corrigi-la?",
+      "answer": "Não. O cliente precisa atualizar e reimplantar a dependência empacotada. O runtime gerenciado e as bibliotecas fornecidas pela aplicação são camadas de manutenção distintas.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 12 · Acesso no RDS",
+      "prompt": "Uma empresa permite que todos os usuários do seu banco RDS leiam uma tabela restrita. Quem deve corrigir as permissões dentro do banco?",
+      "answer": "O cliente. A plataforma gerenciada não substitui a decisão da empresa sobre quais usuários podem acessar cada dado.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 13 · Migrar o banco",
+      "prompt": "Uma empresa migra um banco instalado em EC2 para Amazon RDS convencional. Como muda a responsabilidade pela manutenção do OS subjacente?",
+      "answer": "Ela passa do cliente para a AWS. O cliente ainda administra dados, permissões e escolhas de configuração do uso do banco, porque essas camadas não foram delegadas integralmente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 14 · Migrar a aplicação",
+      "prompt": "Uma aplicação sai do EC2 e passa a executar como funções Lambda. Quem continua responsável por falhas no código e nas dependências entregues pela empresa?",
+      "answer": "O cliente. A migração delega a infraestrutura de execução, mas não a segurança do conteúdo que a empresa desenvolve e empacota.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Cenário 15 · Infraestrutura certificada",
+      "prompt": "Uma aplicação viola um requisito regulatório apesar de usar serviços AWS com certificações relevantes. Por que isso não contradiz o Shared Responsibility Model?",
+      "answer": "Porque as certificações do provedor não atestam automaticamente as configurações e os processos do cliente. A empresa precisa cumprir e demonstrar os requisitos aplicáveis à sua aplicação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-11",
+        "cenario"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/11. Cenários práticos e questões situacionais"
+      ]
+    }
+  ]
+}

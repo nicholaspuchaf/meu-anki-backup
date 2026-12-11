@@ -1,0 +1,43 @@
+{
+  "revision": "1",
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "limits": { "batch": 100, "title": 200, "text": 100000, "css": 20000, "groups": 100, "tag": 80, "collection": 1000, "segment": 100 },
+  "fields": {
+    "templateId": "Required: one of the template IDs below.",
+    "title": "Required nonempty title. Visible before revealing the answer: do not leak it.",
+    "prompt": "Required nonempty front. Plain text except for the html template.",
+    "answer": "Required string; may be empty only for cloze. Include concise success criteria and useful feedback.",
+    "css": "Required string; empty except for html. No external resources.",
+    "tags": "Required array of tag names; no comma-separated strings.",
+    "collections": "Required array of paths, e.g. Programming/Rust/Ownership. Each segment must be nonempty, at most 100 characters, and different from '.' and '..'. Surrounding spaces are trimmed. Ancestors are created automatically."
+  },
+  "templates": {
+    "basic": {
+      "labelKey": "kind.basic",
+      "description": "Plain-text question and answer. Use for recall, explaining services, comparisons, specialist questions and short coding problems. Markdown is not rendered.",
+      "example": { "templateId": "basic", "title": "Ownership: transferência", "prompt": "Em Rust, por que usar uma String após movê-la para outra variável causa erro?", "answer": "O movimento transfere a propriedade. A variável anterior deixa de ser válida, evitando dois donos responsáveis por liberar o mesmo valor.", "css": "", "tags": ["rust", "ownership"], "collections": ["Programação/Rust"] }
+    },
+    "cloze": {
+      "labelKey": "kind.cloze",
+      "description": "Hide meaningful parts with {{c1::answer}}. Positive integers only, no nesting or ::hint syntax. The same number hides multiple parts together; different numbers generate separate review cards. Other numbered answers remain visible. answer is optional feedback (string may be empty).",
+      "example": { "templateId": "cloze", "title": "Dono de um valor", "prompt": "Em Rust, um valor possui {{c1::um único dono}} por vez.", "answer": "Mover um valor transfere sua propriedade.", "css": "", "tags": ["rust"], "collections": ["Programação/Rust"] }
+    },
+    "error": {
+      "labelKey": "kind.error",
+      "description": "Plain-text error diagnosis. Front explicitly asks to find an error in a claim or code. Back identifies the error, corrects it, explains why, and may give a counterexample. No automatic code execution or grading.",
+      "example": { "templateId": "error", "title": "Complexidade da busca", "prompt": "Encontre o erro: uma busca linear em uma lista não ordenada sempre encontra um elemento em O(1).", "answer": "A afirmação confunde melhor caso com pior caso. No pior caso, a busca inspeciona n elementos: O(n). O primeiro elemento pode ser encontrado em O(1).", "css": "", "tags": ["complexidade"], "collections": ["Programação/Algoritmos"] }
+    },
+    "html": {
+      "labelKey": "kind.html",
+      "description": "Sanitized HTML front and back, optional isolated CSS. No JavaScript, forms, images, external resources or links. Make it readable on narrow screens and in both themes. Use only allowed tags/attributes below; style attributes are removed. Avoid revealing the answer in front-side details/summary.",
+      "example": { "templateId": "html", "title": "Busca binária: pré-condição", "prompt": "<p>Qual pré-condição permite descartar metade dos candidatos em uma busca binária?</p>", "answer": "<p>A sequência precisa estar <strong>ordenada</strong> pelo mesmo critério usado na comparação.</p>", "css": "p { max-width: 60ch; margin-inline: auto; }", "tags": ["busca-binária"], "collections": ["Programação/Algoritmos"] }
+    }
+  },
+  "html": {
+    "allowedTags": ["p", "div", "span", "br", "hr", "h1", "h2", "h3", "h4", "strong", "em", "b", "i", "u", "s", "ul", "ol", "li", "blockquote", "pre", "code", "table", "thead", "tbody", "tr", "th", "td", "sub", "sup", "mark", "details", "summary"],
+    "allowedAttributes": ["class", "id", "title", "colspan", "rowspan"]
+  },
+  "packetExample": { "format": "meu-anki-flashcards", "version": 1, "templateRevision": "1", "cards": [] },
+  "importInstructions": "Replace cards with 1–100 draft objects. Do not supply IDs, scheduling, ratings, timestamps or reviews. The app creates them. Library > Import cards adds to the current library; Restore backup is a different, replacing operation. Identical content is skipped; its tags/collections are merged. Editor layouts are not templates."
+}

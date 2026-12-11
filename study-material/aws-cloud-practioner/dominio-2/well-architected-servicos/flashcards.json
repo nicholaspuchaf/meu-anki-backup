@@ -1,0 +1,1031 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "As duas camadas",
+      "prompt": "No AWS Shared Responsibility Model, qual é a diferença entre Security OF the Cloud e Security IN the Cloud?",
+      "answer": "OF: a AWS protege a infraestrutura que opera. IN: o cliente protege o uso dos serviços, seus dados e configurações. A divisão acompanha o controle de cada camada.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "conceitos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "O serviço muda a divisão",
+      "prompt": "Por que a responsabilidade por segurança muda ao trocar uma instância EC2 por um serviço abstraído, como S3?",
+      "answer": "O cliente deixa de administrar algumas camadas, como o guest OS, mas mantém decisões sobre seus dados e acessos. A abstração reduz tarefas operacionais sem eliminar essas decisões.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "conceitos"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "cloze",
+      "title": "Duas camadas de sistema operacional",
+      "prompt": "Em EC2, a AWS administra o sistema operacional do {{c1::host físico}}; o cliente administra o sistema operacional {{c2::convidado da instância}}.",
+      "answer": "São camadas diferentes. Corrigir o host não atualiza automaticamente o guest OS nem os programas instalados pelo cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Controles herdados",
+      "prompt": "Por que a segurança física do data center AWS é um controle herdado pelo cliente?",
+      "answer": "A AWS executa esse controle na infraestrutura utilizada pelo cliente. O cliente aproveita essa proteção e suas evidências, sem operar a segurança física das instalações.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Um controle em camadas distintas",
+      "prompt": "Encontre o erro: «Patch Management compartilhado significa que AWS e cliente instalam o mesmo patch no mesmo componente.»",
+      "answer": "O controle se aplica em camadas distintas: cada parte mantém os componentes sob sua gestão. Compartilhar a categoria não transfere todas as tarefas ao provedor.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Quem configura o quê?",
+      "prompt": "Como Configuration Management se divide entre infraestrutura AWS e aplicações do cliente?",
+      "answer": "A AWS configura a infraestrutura que opera; o cliente configura aplicações e recursos sob seu controle. Uma configuração segura do provedor não determina automaticamente a configuração da aplicação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Treinamento de segurança",
+      "prompt": "Quem é responsável por treinar os funcionários do cliente no modelo compartilhado da AWS?",
+      "answer": "O cliente. A AWS capacita suas próprias equipes; cada organização implementa o controle de treinamento para as pessoas sob sua gestão.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma exigência da aplicação",
+      "prompt": "Uma aplicação exige isolamento de determinados dados em zonas de segurança. Quem deve desenhar essa separação lógica ao utilizar serviços AWS?",
+      "answer": "O cliente. Esse controle depende das necessidades da aplicação e de como ela é implantada, embora utilize mecanismos fornecidos pela AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Preparar um patch gerenciado",
+      "prompt": "Na manutenção gerenciada descrita pelo Well-Architected, quem desenvolve e valida patches dos componentes AWS?",
+      "answer": "A AWS prepara e disponibiliza essas correções. A aplicação pode exigir ações do cliente, conforme o serviço.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "manutencao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "A manutenção exige uma ação",
+      "prompt": "Se uma atualização gerenciada exige uma janela ou reinício, qual tarefa cabe ao cliente?",
+      "answer": "Revisar o aviso e providenciar sua aplicação no prazo, pelas opções do serviço. Gerenciado não significa ausência de ação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "manutencao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Patches transparentes",
+      "prompt": "Nos serviços multilocatários citados pelo Well-Architected, quem aplica patches da plataforma sem exigir ação do cliente?",
+      "answer": "A AWS. Essa manutenção não atualiza o código do cliente; conhecer a documentação do serviço continua necessário.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "manutencao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Consultar a regra específica",
+      "prompt": "Encontre o erro: «Todos os serviços AWS têm o mesmo processo de manutenção.»",
+      "answer": "Notificações, janelas e mecanismos de atualização variam. Confira a documentação do serviço e da modalidade utilizados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "manutencao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Evidência e conformidade",
+      "prompt": "Como os documentos de conformidade da AWS ajudam a avaliar controles sem comprovar automaticamente a conformidade da aplicação do cliente?",
+      "answer": "Eles fornecem evidências sobre controles do provedor dentro de seu escopo. O cliente ainda avalia e documenta os controles do próprio uso, da aplicação e dos dados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Rótulos não bastam",
+      "prompt": "Encontre o erro: «IAM, VPC e WAF são controles específicos do cliente; portanto a AWS não administra a infraestrutura desses serviços.»",
+      "answer": "Não. Controle específico do cliente é uma categoria de responsabilidade, não um modelo de hospedagem do serviço inteiro. A AWS opera a plataforma; o cliente define os controles de uso.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "well-architected",
+        "classificacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/00. Fundamentos e controles"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "01. Amazon EC2: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon EC2 em instâncias administradas pelo cliente? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: IaaS para instâncias administradas pelo cliente.\n\nAWS: Mantém hardware, virtualização e host físico.\nCliente: Mantém guest OS, patches, aplicações, dados e regras dos Security Groups.\n\nPor quê: O guest OS está sob controle do cliente.\n\nO que faz: Fornece máquinas virtuais para executar sistemas e aplicações.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-01"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "02. AWS Lambda: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Lambda em funções de eventos com managed runtime ou container image? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Serverless; considere o modo de runtime.\n\nAWS: Opera servidores, OS e infraestrutura do ambiente gerenciado.\nCliente: Protege código, dependências, dados e IAM; acompanha o modo de atualização do runtime. Container images exigem reconstrução e novo deploy pelo cliente.\n\nPor quê: Gerenciar o runtime não atualiza as bibliotecas empacotadas pelo cliente.\n\nO que faz: Executa funções em resposta a eventos sem administrar servidores.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-02"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "03. Amazon ECS: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon ECS comparando EC2 autogerenciado com Fargate? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Orquestração gerenciada; a capacidade de execução muda a divisão.\n\nAWS: Opera o plano de controle do ECS e, com Fargate, a infraestrutura de execução.\nCliente: Protege containers, imagens, dados e IAM; com EC2 autogerenciado, também mantém o OS dos nós.\n\nPor quê: Orquestrar containers não define quem administra os hosts.\n\nO que faz: Organiza a implantação e a execução de aplicações em containers.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-03"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "04. Amazon EKS: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon EKS considerando nós autogerenciados, managed node groups, Fargate ou Auto Mode? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Kubernetes gerenciado; responsabilidades dos nós dependem da modalidade.\n\nAWS: Opera o control plane; Fargate e EKS Auto Mode delegam mais infraestrutura à AWS.\nCliente: Protege workloads, imagens, permissões e rede; mantém nós autogerenciados. Managed node groups ainda exigem acompanhar e aplicar atualizações pertinentes.\n\nPor quê: Control plane gerenciado não significa que qualquer modalidade gerencie todos os nós.\n\nO que faz: Permite executar aplicações usando Kubernetes na AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-04"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "05. AWS Fargate: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Fargate para executar containers? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Computação serverless para containers.\n\nAWS: Provisiona e mantém a infraestrutura e o OS que executam os containers.\nCliente: Protege imagens, código, dependências, dados, permissões e configurações das tasks ou pods.\n\nPor quê: A AWS mantém o host, mas a imagem da aplicação continua sob controle do cliente.\n\nO que faz: Executa containers de ECS ou EKS sem administrar servidores.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-05"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "06. Amazon Lightsail: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon Lightsail especificamente nas instâncias virtuais? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: IaaS simplificado para suas instâncias virtuais.\n\nAWS: Mantém a infraestrutura física e a virtualização.\nCliente: Atualiza e protege o OS e as aplicações da instância, dados e regras de acesso.\n\nPor quê: A simplicidade do pacote não transfere o guest OS à AWS.\n\nO que faz: Oferece VPS e recursos de nuvem com operação simplificada.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-06"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "07. AWS Elastic Beanstalk: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Elastic Beanstalk em um ambiente Standard com plataforma suportada? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Plataforma gerenciada; manutenção depende da configuração.\n\nAWS: Provisiona o ambiente e disponibiliza atualizações das plataformas suportadas; managed updates pode aplicar patches e versões menores.\nCliente: Mantém código, dependências e configurações; usa plataforma suportada e trata falhas de atualização. Sem managed updates, providencia as correções pertinentes.\n\nPor quê: Automação de deploy não elimina a manutenção dos componentes controlados pelo cliente.\n\nO que faz: Facilita implantar aplicações web e operar seus ambientes.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-07"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "08. Amazon EC2 Auto Scaling: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon EC2 Auto Scaling para um grupo de instâncias administradas pelo cliente? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Serviço de escalabilidade gerenciado sobre instâncias EC2.\n\nAWS: Opera o mecanismo que ajusta a quantidade de instâncias conforme a configuração.\nCliente: Define políticas, limites e launch templates; mantém OS, aplicações e imagens das instâncias que administra.\n\nPor quê: Escalar instâncias não corrige automaticamente o software nelas.\n\nO que faz: Aumenta ou reduz automaticamente a quantidade de instâncias EC2.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-08"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "09. Amazon ECR: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon ECR para imagens privadas de containers? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Registro de imagens gerenciado.\n\nAWS: Opera a infraestrutura do registro e seus mecanismos de armazenamento.\nCliente: Define permissões e ciclo de vida dos repositórios e corrige vulnerabilidades das imagens que publica.\n\nPor quê: Armazenar ou escanear uma imagem não corrige seu conteúdo.\n\nO que faz: Armazena e distribui imagens de containers.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-09"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "10. AWS Batch: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Batch considerando o compute environment escolhido? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Agendamento gerenciado; execução depende do compute environment.\n\nAWS: Opera a orquestração dos jobs; a infraestrutura de execução varia entre EC2, Fargate e outras opções.\nCliente: Protege código e imagens, configura jobs, IAM e rede, e acompanha a manutenção exigida no ambiente escolhido.\n\nPor quê: Gerenciar filas de jobs não define sozinho quem mantém os hosts.\n\nO que faz: Agenda e executa trabalhos de processamento em lote.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-10"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/01. Computação"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "11. Amazon S3: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon S3 para buckets e objetos? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Armazenamento de objetos abstraído e gerenciado.\n\nAWS: Mantém servidores, OS e plataforma de armazenamento.\nCliente: Classifica dados e configura políticas, acesso público e opções de criptografia e retenção.\n\nPor quê: A AWS guarda os objetos, mas não escolhe os acessos autorizados pela empresa.\n\nO que faz: Armazena objetos, como arquivos, imagens e backups, em buckets.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-11"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/02. Armazenamento"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "12. Amazon EBS: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon EBS em volumes anexados a uma instância EC2 do cliente? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Armazenamento em blocos gerenciado, usado como infraestrutura.\n\nAWS: Opera a infraestrutura que fornece os volumes e snapshots.\nCliente: Configura volumes, snapshots e criptografia; administra os dados e o sistema de arquivos no OS que utiliza o volume.\n\nPor quê: Gerenciar o dispositivo de armazenamento não administra o sistema de arquivos do cliente.\n\nO que faz: Fornece volumes de disco em blocos para instâncias EC2.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-12"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/02. Armazenamento"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "13. Amazon EFS: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon EFS para arquivos compartilhados? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Armazenamento de arquivos gerenciado e serverless.\n\nAWS: Opera e mantém a infraestrutura do sistema de arquivos.\nCliente: Administra arquivos, permissões, controles de rede e configurações de proteção.\n\nPor quê: Serverless remove a gestão dos servidores, não a definição dos acessos aos arquivos.\n\nO que faz: Fornece um sistema de arquivos compartilhado, acessível por NFS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-13"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/02. Armazenamento"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "14. Amazon S3 Glacier: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon S3 Glacier considerando as classes de armazenamento S3 Glacier? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Classes de arquivamento abstraídas do Amazon S3.\n\nAWS: Opera a infraestrutura de armazenamento de arquivos de longo prazo.\nCliente: Escolhe a classe adequada, retenção, permissões e opções de recuperação.\n\nPor quê: O serviço não escolhe por você quanto tempo reter dados nem a urgência da recuperação.\n\nO que faz: As classes S3 Glacier permitem arquivar objetos com diferentes custos e características de acesso.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-14"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/02. Armazenamento"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "15. AWS Storage Gateway: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Storage Gateway com appliance no ambiente local? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Integração híbrida gerenciada, com componentes locais.\n\nAWS: Opera a parte do serviço hospedada na AWS e os recursos de armazenamento correspondentes.\nCliente: Configura gateway, acessos e conectividade; administra a infraestrutura local onde o appliance é implantado e acompanha suas atualizações.\n\nPor quê: O serviço de nuvem não transfere à AWS a gestão do data center do cliente.\n\nO que faz: Conecta ambientes locais a serviços de armazenamento AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-15"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/02. Armazenamento"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "16. AWS Backup: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Backup para backups de recursos suportados? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Proteção de dados gerenciada e orientada por políticas.\n\nAWS: Opera o serviço e executa os backups configurados para os recursos suportados.\nCliente: Define recursos protegidos, frequência, retenção, permissões e objetivos de recuperação; verifica os resultados.\n\nPor quê: Executar um backup não determina a política de recuperação do negócio.\n\nO que faz: Centraliza e automatiza políticas de backup de recursos.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-16"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/02. Armazenamento"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "17. Amazon FSx: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon FSx conforme a variante de sistema de arquivos escolhida? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Família de sistemas de arquivos gerenciados.\n\nAWS: Opera servidores e componentes gerenciados do sistema de arquivos escolhido.\nCliente: Administra dados, permissões, integração de identidade, rede e opções de proteção pertinentes.\n\nPor quê: As tarefas de acesso e configuração dependem do uso e da variante FSx.\n\nO que faz: Oferece sistemas de arquivos gerenciados para workloads específicos, como Windows File Server.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-17"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/02. Armazenamento"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "18. Amazon RDS: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon RDS no RDS convencional, sem presumir as mesmas regras para RDS Custom? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Banco relacional gerenciado; a modalidade importa.\n\nAWS: Mantém a infraestrutura e, no RDS convencional, OS e mecanismo conforme o processo de manutenção do serviço.\nCliente: Administra dados, usuários, acessos e configurações; acompanha versões, retenção e ações de manutenção necessárias.\n\nPor quê: Banco gerenciado não transfere as decisões de acesso nem todas as ações de atualização.\n\nO que faz: Facilita criar e operar bancos relacionais na AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-18"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/03. Bancos de dados"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "19. Amazon Aurora: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon Aurora na modalidade escolhida? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Banco relacional gerenciado.\n\nAWS: Opera a infraestrutura, o armazenamento distribuído e componentes gerenciados do banco.\nCliente: Administra dados, usuários, permissões, parâmetros e escolhas de manutenção e capacidade da modalidade usada.\n\nPor quê: A operação da plataforma não determina os privilégios de cada usuário do banco.\n\nO que faz: Oferece um banco relacional compatível com MySQL e PostgreSQL.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-19"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/03. Bancos de dados"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "20. Amazon DynamoDB: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon DynamoDB para tabelas da aplicação? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Banco NoSQL serverless e abstraído.\n\nAWS: Opera e atualiza a infraestrutura e a plataforma do banco.\nCliente: Define tabelas e modelagem, protege dados e configura permissões e opções de recuperação.\n\nPor quê: A AWS mantém o banco como serviço; o cliente decide como usar e proteger seus dados.\n\nO que faz: Armazena dados chave-valor e documentos sem administrar servidores.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-20"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/03. Bancos de dados"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "21. Amazon ElastiCache: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon ElastiCache comparando clusters baseados em nós e ElastiCache Serverless? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Cache gerenciado, com modos baseado em nós e serverless.\n\nAWS: Opera a infraestrutura e a manutenção gerenciada do mecanismo.\nCliente: Protege dados e acessos e configura o cache; em clusters de nós, acompanha capacidade e aplicação de atualizações pertinentes.\n\nPor quê: O modo escolhido muda a carga operacional, mas não elimina as configurações do cliente.\n\nO que faz: Fornece armazenamento em memória para reduzir latência e aliviar outros sistemas.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-21"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/03. Bancos de dados"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "22. Amazon Redshift: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon Redshift conforme o modo provisionado ou Serverless? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Data warehouse gerenciado; existe modalidade Serverless.\n\nAWS: Opera a infraestrutura e os componentes gerenciados do data warehouse.\nCliente: Administra dados, usuários, permissões, consultas e configurações; escolhe capacidade conforme a modalidade.\n\nPor quê: Delegar a plataforma analítica não decide quem pode consultar os dados da empresa.\n\nO que faz: Permite analisar grandes conjuntos de dados com SQL.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-22"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/03. Bancos de dados"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "23. Amazon DocumentDB: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon DocumentDB para bancos de documentos? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Banco de documentos gerenciado.\n\nAWS: Opera a infraestrutura e a plataforma gerenciada do banco.\nCliente: Administra documentos, usuários, credenciais, rede e configurações de proteção.\n\nPor quê: A segurança dos dados e dos acessos depende das escolhas do cliente.\n\nO que faz: Fornece um banco orientado a documentos com compatibilidade com MongoDB.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-23"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/03. Bancos de dados"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "24. Amazon Neptune: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon Neptune para um banco de grafos? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Banco de grafos gerenciado.\n\nAWS: Opera a infraestrutura e os componentes gerenciados do mecanismo.\nCliente: Administra dados do grafo, acesso, rede e configurações de proteção e uso.\n\nPor quê: O serviço mantém o mecanismo, mas o cliente define como seus dados podem ser usados.\n\nO que faz: Armazena e consulta relacionamentos, como conexões de recomendações ou fraudes.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-24"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/03. Bancos de dados"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "25. Amazon MemoryDB: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon MemoryDB para dados em memória com durabilidade? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Banco em memória durável e gerenciado.\n\nAWS: Opera a infraestrutura e os mecanismos gerenciados de persistência e manutenção.\nCliente: Administra dados, autenticação, permissões, rede e configurações do cluster.\n\nPor quê: Durabilidade gerenciada não define as credenciais ou os acessos autorizados do cliente.\n\nO que faz: Oferece banco durável em memória compatível com Valkey e Redis OSS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-25"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/03. Bancos de dados"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "26. Amazon VPC: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon VPC para a rede virtual de uma aplicação? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Rede virtual configurável sobre infraestrutura AWS.\n\nAWS: Mantém a infraestrutura física da rede e os componentes do serviço.\nCliente: Desenha sub-redes e rotas e configura network ACLs e Security Groups pertinentes.\n\nPor quê: Arquitetura e regras lógicas do cliente são diferentes da rede física do provedor.\n\nO que faz: Permite criar redes virtuais logicamente isoladas para recursos AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-26"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "27. Amazon Route 53: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon Route 53 para DNS e roteamento? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: DNS e roteamento gerenciados e abstraídos.\n\nAWS: Opera a infraestrutura do serviço DNS e seus mecanismos.\nCliente: Define registros DNS, políticas de roteamento e configurações de health checks e acesso.\n\nPor quê: A AWS opera o DNS, mas não escolhe quais destinos representam corretamente a aplicação.\n\nO que faz: Resolve nomes de domínio e direciona tráfego para destinos configurados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-27"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "28. Amazon CloudFront: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon CloudFront para uma distribuição de conteúdo? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Distribuição de conteúdo gerenciada e abstraída.\n\nAWS: Opera a rede de edge locations e a plataforma de distribuição.\nCliente: Configura distribuições, origens, cache e controles de acesso ao conteúdo e à origem.\n\nPor quê: Entregar conteúdo pela AWS não torna automaticamente sua origem ou seus objetos privados.\n\nO que faz: Entrega conteúdo aos usuários usando uma rede de distribuição global, ou CDN.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-28"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "29. Elastic Load Balancing: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Elastic Load Balancing conforme o tipo de load balancer escolhido? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Balanceamento de carga gerenciado.\n\nAWS: Opera e mantém a plataforma do load balancer.\nCliente: Configura listeners, destinos, health checks, certificados quando aplicáveis e regras de acesso.\n\nPor quê: A AWS executa o balanceamento; o cliente define como encaminhar e proteger o tráfego.\n\nO que faz: Distribui tráfego entre destinos, como instâncias e containers.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-29"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "30. Amazon API Gateway: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon API Gateway para publicar APIs? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Plataforma de APIs gerenciada e serverless.\n\nAWS: Opera a infraestrutura e os componentes gerenciados do gateway.\nCliente: Define APIs, integrações, autenticação, autorização e políticas pertinentes.\n\nPor quê: Hospedar uma API não decide quais chamadas cada usuário deve poder fazer.\n\nO que faz: Publica e gerencia APIs HTTP, REST ou WebSocket.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-30"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "31. AWS Direct Connect: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Direct Connect em uma conexão entre rede local e AWS? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Conectividade híbrida com responsabilidades por trecho.\n\nAWS: Opera os componentes do serviço sob seu controle na AWS.\nCliente: Providencia e configura seu lado da conexão, equipamentos, roteamento e integrações com a operadora ou parceiro contratado.\n\nPor quê: As responsabilidades seguem quem opera cada trecho; a AWS não administra toda a rede local.\n\nO que faz: Conecta a rede do cliente à AWS por uma ligação de rede dedicada.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-31"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "32. AWS Site-to-Site VPN: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Site-to-Site VPN conectando uma rede local à AWS? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Conectividade VPN gerenciada no lado AWS.\n\nAWS: Opera os endpoints e a infraestrutura VPN gerenciados na AWS.\nCliente: Configura parâmetros, rotas e o customer gateway, e mantém seus equipamentos e sua rede.\n\nPor quê: Um túnel depende da configuração e da operação de ambos os lados.\n\nO que faz: Cria conexões IPsec entre a rede do cliente e a AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-32"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "33. AWS Transit Gateway: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Transit Gateway para interconectar redes? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Hub de rede gerenciado.\n\nAWS: Opera a infraestrutura do hub e seus mecanismos de encaminhamento.\nCliente: Configura attachments, tabelas de rotas, propagação e segmentação.\n\nPor quê: Conectar redes não define automaticamente quais delas devem se comunicar.\n\nO que faz: Interconecta VPCs e redes locais por um ponto central de trânsito.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-33"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "34. AWS Global Accelerator: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Global Accelerator para acelerar acesso a aplicações? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Aceleração global de tráfego gerenciada e abstraída.\n\nAWS: Opera a infraestrutura global de aceleração e seus mecanismos.\nCliente: Configura listeners, endpoints e as opções de encaminhamento e proteção de seus recursos.\n\nPor quê: A AWS oferece o caminho; o cliente define quais aplicações recebem o tráfego.\n\nO que faz: Direciona tráfego de usuários a endpoints pela rede global AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-34"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/04. Redes e distribuição"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "35. AWS IAM: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS IAM para identidades e acessos aos recursos AWS? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Serviço de identidade gerenciado; políticas são controle do cliente.\n\nAWS: Opera a infraestrutura de autenticação e autorização do IAM.\nCliente: Define identidades, roles e políticas, aplica least privilege e protege credenciais.\n\nPor quê: O provedor executa a autorização segundo as políticas, mas não decide os privilégios do negócio.\n\nO que faz: Controla quem pode acessar recursos AWS e quais ações pode executar.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-35"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/05. Segurança e identidade"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "36. AWS KMS: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS KMS considerando chaves sob controle do cliente? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Gerenciamento de chaves gerenciado.\n\nAWS: Opera a infraestrutura criptográfica e os mecanismos de proteção de chaves do serviço.\nCliente: Define key policies e permissões das chaves que controla e configura seu uso nos serviços.\n\nPor quê: Disponibilizar criptografia não define quais identidades devem usar cada chave.\n\nO que faz: Permite criar, controlar e utilizar chaves criptográficas para proteger dados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-36"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/05. Segurança e identidade"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "37. AWS WAF: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS WAF para proteger uma aplicação web? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Firewall de aplicações gerenciado; regras são controle do cliente.\n\nAWS: Opera o mecanismo do WAF e mantém os componentes e conjuntos de regras gerenciados que oferece.\nCliente: Escolhe e configura web ACLs, associa proteções aos recursos e acompanha falsos positivos e cobertura.\n\nPor quê: Oferecer regras gerenciadas não elimina a necessidade de escolher e avaliar sua aplicação.\n\nO que faz: Inspeciona requisições web e aplica regras de filtragem.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-37"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/05. Segurança e identidade"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "38. AWS Shield: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Shield considerando proteções automáticas e Shield Advanced? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Proteção DDoS gerenciada; o nível de proteção importa.\n\nAWS: Oferece proteção automática contra ataques DDoS comuns e capacidades adicionais no Shield Advanced.\nCliente: Projeta a resiliência da aplicação e configura proteções e recursos adicionais conforme a modalidade.\n\nPor quê: Proteção de rede não substitui a arquitetura nem os controles da aplicação.\n\nO que faz: Ajuda a detectar e mitigar ataques de negação de serviço distribuída.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-38"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/05. Segurança e identidade"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "39. Amazon GuardDuty: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon GuardDuty para detecção de ameaças? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Detecção de ameaças gerenciada.\n\nAWS: Opera a análise de sinais e os mecanismos de detecção do serviço.\nCliente: Configura os recursos de proteção pertinentes, investiga findings e responde aos incidentes.\n\nPor quê: Detectar uma ameaça não equivale a resolver automaticamente todo o incidente.\n\nO que faz: Analisa sinais de atividade para identificar comportamentos potencialmente maliciosos.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-39"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/05. Segurança e identidade"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "40. Amazon Inspector: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon Inspector para avaliar workloads suportados? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Avaliação de vulnerabilidades gerenciada.\n\nAWS: Opera os mecanismos de descoberta e análise dos workloads suportados.\nCliente: Configura cobertura e acesso, avalia findings e providencia correções nos componentes que controla.\n\nPor quê: Um relatório de vulnerabilidade não significa que o patch já foi aplicado.\n\nO que faz: Identifica vulnerabilidades de software e exposição indevida de rede em workloads suportados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-40"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/05. Segurança e identidade"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "41. AWS Secrets Manager: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Secrets Manager para credenciais da aplicação? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Gerenciamento de segredos gerenciado.\n\nAWS: Opera a plataforma de armazenamento e os mecanismos de recuperação e rotação disponibilizados.\nCliente: Define segredos, acessos e configuração de rotação e verifica a integração com a aplicação.\n\nPor quê: O serviço não escolhe sozinho quem deve ler o segredo nem toda política de rotação.\n\nO que faz: Armazena e fornece credenciais e outros segredos sem embuti-los no código.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-41"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/05. Segurança e identidade"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "42. Amazon Cognito: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon Cognito para usuários de uma aplicação? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Identidade de aplicações gerenciada.\n\nAWS: Opera os componentes gerenciados de autenticação e emissão de tokens.\nCliente: Configura pools, provedores de identidade, políticas e integrações; aplica a autorização correta na aplicação.\n\nPor quê: Autenticar um usuário não determina automaticamente todos os dados que ele pode acessar.\n\nO que faz: Fornece cadastro e autenticação de usuários para aplicações web e mobile.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-42"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/05. Segurança e identidade"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "43. Amazon CloudWatch: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon CloudWatch para monitorar recursos e aplicações? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Observabilidade gerenciada.\n\nAWS: Opera a plataforma de métricas, logs e alarmes.\nCliente: Configura coleta e agentes quando necessários, alarmes, acessos e retenção; responde aos sinais relevantes.\n\nPor quê: Coletar dados não define os limites e as ações adequados para cada aplicação.\n\nO que faz: Ajuda a observar recursos e aplicações por métricas, logs e outros dados operacionais.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-43"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/06. Monitoramento e governança"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "44. AWS CloudTrail: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS CloudTrail para auditoria de atividades? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Auditoria de atividades gerenciada.\n\nAWS: Opera a plataforma de registro de eventos disponibilizada pelo serviço.\nCliente: Configura a cobertura adicional necessária, trilhas ou armazenamento de eventos, destinos, retenção e proteção dos registros.\n\nPor quê: A existência de histórico padrão não resolve todos os requisitos de registro e retenção.\n\nO que faz: Registra atividades de usuários, roles e serviços para apoiar auditoria.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-44"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/06. Monitoramento e governança"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "45. AWS Config: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Config para avaliar configurações de recursos? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Registro e avaliação de configurações gerenciados.\n\nAWS: Opera os mecanismos de registro e avaliação do serviço.\nCliente: Escolhe os recursos registrados, regras e parâmetros de avaliação e configura ou executa remediações.\n\nPor quê: Identificar um desvio não garante sua correção sem uma ação ou automação configurada.\n\nO que faz: Acompanha configurações de recursos e permite avaliar se atendem às regras definidas.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-45"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/06. Monitoramento e governança"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "46. AWS Organizations: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Organizations para governar múltiplas contas? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Governança de múltiplas contas gerenciada.\n\nAWS: Opera a plataforma de organização e aplicação das políticas suportadas.\nCliente: Organiza contas e unidades organizacionais e define políticas, incluindo SCPs quando usadas.\n\nPor quê: SCPs limitam permissões possíveis; não concedem acesso por si mesmas.\n\nO que faz: Centraliza a gestão de contas AWS e controles organizacionais.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-46"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/06. Monitoramento e governança"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "47. AWS Systems Manager: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de AWS Systems Manager para gerenciar máquinas do cliente? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Gerenciamento operacional e automação gerenciados.\n\nAWS: Opera a plataforma e os mecanismos de gerenciamento e execução disponibilizados.\nCliente: Configura agentes e acessos quando exigidos, automações, manutenção e critérios de aplicação de patches nos recursos que administra.\n\nPor quê: Automatizar a manutenção não transfere a decisão e a verificação das políticas de patch do cliente.\n\nO que faz: Ajuda a gerenciar e automatizar operações de máquinas e recursos em escala.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-47"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/06. Monitoramento e governança"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "48. Amazon SQS: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon SQS para filas de mensagens? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Filas gerenciadas e serverless.\n\nAWS: Opera a infraestrutura das filas e os mecanismos de armazenamento e entrega.\nCliente: Define mensagens, permissões, retenção e configurações da fila; implementa corretamente produtores e consumidores.\n\nPor quê: Entregar mensagens não define quem pode consumi-las nem a lógica de processamento.\n\nO que faz: Desacopla componentes usando filas de mensagens.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-48"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/07. Integração e mensageria"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "49. Amazon SNS: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon SNS para comunicação publish/subscribe? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Publicação e assinatura gerenciadas e serverless.\n\nAWS: Opera a infraestrutura de tópicos e os mecanismos de distribuição.\nCliente: Configura tópicos, assinaturas, políticas de acesso e endpoints consumidores.\n\nPor quê: A plataforma distribui mensagens, mas o cliente define seus destinatários autorizados.\n\nO que faz: Distribui publicações de um tópico a múltiplos assinantes.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-49"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/07. Integração e mensageria"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "50. Amazon EventBridge: responsabilidade compartilhada",
+      "prompt": "Qual é o modelo de responsabilidade compartilhada de Amazon EventBridge para integrar aplicações por eventos? Indique o nível de gerenciamento e o que cabe à AWS e ao cliente.",
+      "answer": "Modelo: Roteamento de eventos gerenciado e serverless.\n\nAWS: Opera a infraestrutura e os mecanismos gerenciados de processamento e entrega.\nCliente: Configura buses ou pipes, regras e destinos quando aplicáveis, permissões e tratamento dos eventos na aplicação.\n\nPor quê: A AWS executa o roteamento configurado; o cliente define quais eventos acionam quais componentes.\n\nO que faz: Conecta componentes a partir de eventos, filtrando e encaminhando informações.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "servicos-aws",
+        "servico-50"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/12. Well-Architected e responsabilidade por serviço/07. Integração e mensageria"
+      ]
+    }
+  ]
+}

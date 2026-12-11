@@ -1,0 +1,135 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "Dois objetivos relacionados",
+      "prompt": "Qual diferença existe entre segurança e conformidade em uma aplicação na AWS?",
+      "answer": "Segurança busca proteger sistemas e dados contra riscos. Conformidade demonstra atendimento a requisitos aplicáveis; cumprir um conjunto de requisitos não elimina todos os riscos de segurança.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-10",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/10. Segurança e conformidade no modelo compartilhado"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "O alcance de uma certificação",
+      "prompt": "A AWS possui certificações e relatórios de conformidade para serviços e infraestrutura dentro de determinados escopos. O que o cliente deve observar antes de utilizá-los como evidência?",
+      "answer": "O escopo e a aplicabilidade aos serviços e ao uso da empresa. A evidência do provedor sustenta os controles que ele opera, sem comprovar automaticamente os controles da aplicação do cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-10",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/10. Segurança e conformidade no modelo compartilhado"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "A aplicação da empresa",
+      "prompt": "Quem responde por verificar se os controles da aplicação do cliente atendem aos requisitos regulatórios aplicáveis ao seu uso?",
+      "answer": "O cliente. Ele controla o uso da aplicação e de seus dados, e precisa comprovar os controles que não são executados pelo provedor.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-10",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/10. Segurança e conformidade no modelo compartilhado"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Uma conclusão inválida",
+      "prompt": "Encontre o erro: «Usamos infraestrutura AWS certificada; logo nossa aplicação já cumpre automaticamente todos os requisitos de conformidade.»",
+      "answer": "A certificação da infraestrutura não valida automaticamente o uso e os controles do cliente. A empresa ainda deve verificar suas configurações, processos e evidências para os requisitos aplicáveis.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-10",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/10. Segurança e conformidade no modelo compartilhado"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Um controle aproveitado",
+      "prompt": "Por que o cliente pode aproveitar evidências dos controles de acesso físico dos data centers AWS como controles herdados?",
+      "answer": "Porque a AWS executa esses controles na infraestrutura utilizada pelo cliente. O cliente pode aproveitar sua cobertura e evidências, respeitando o escopo, em vez de operar a segurança física dessas instalações.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-10",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/10. Segurança e conformidade no modelo compartilhado"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Onde buscar evidências do provedor?",
+      "prompt": "Um auditor solicita relatórios de segurança e conformidade da AWS. Qual serviço pode disponibilizar esses documentos sob demanda?",
+      "answer": "AWS Artifact. Ele fornece documentos e relatórios do provedor para apoiar a avaliação e a auditoria; o cliente ainda reúne evidências dos controles da própria empresa.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-10",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/10. Segurança e conformidade no modelo compartilhado"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Dados e localização",
+      "prompt": "Uma aplicação tem requisitos específicos sobre a localização dos dados. Quem precisa verificar se as regiões e a arquitetura escolhidas atendem a esses requisitos?",
+      "answer": "O cliente. Escolher localização e arquitetura é parte de seu uso do serviço; a conformidade geral da infraestrutura não resolve automaticamente os requisitos de seus dados.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-10",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/10. Segurança e conformidade no modelo compartilhado"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Demonstrar o que foi feito",
+      "prompt": "Por que habilitar um controle de segurança sem guardar evidências pode ser insuficiente em uma auditoria?",
+      "answer": "Porque a auditoria precisa verificar o atendimento aos requisitos, não apenas receber uma afirmação de que o controle existe. O cliente documenta configurações, processos e evidências sob sua responsabilidade.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-10",
+        "conformidade"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/10. Segurança e conformidade no modelo compartilhado"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "meu-anki-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.23.0",
+  "scripts": {
+    "dev": "pnpm --filter meu-anki dev",
+    "build": "pnpm --filter meu-anki build",
+    "preview": "pnpm --filter meu-anki preview",
+    "check": "pnpm --filter meu-anki check",
+    "test": "pnpm --filter meu-anki test",
+    "test:e2e": "pnpm --filter meu-anki test:e2e",
+    "test:rust": "cargo test --manifest-path backend/Cargo.toml -p meu-anki-core",
+    "desktop": "pnpm --filter meu-anki tauri dev",
+    "desktop:build": "pnpm --filter meu-anki tauri build"
+  }
+}

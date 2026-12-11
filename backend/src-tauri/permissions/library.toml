@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "library-access"
+description = "Leitura e gravação transacional da biblioteca local."
+commands.allow = ["load_library", "save_library"]

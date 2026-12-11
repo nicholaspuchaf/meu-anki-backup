@@ -1,0 +1,167 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "html",
+      "title": "Quem administra o OS?",
+      "prompt": "<p>Compare apenas a manutenção do <strong>sistema operacional</strong> nestes casos:</p><table><thead><tr><th>Serviço</th><th>Camada</th></tr></thead><tbody><tr><td>Amazon EC2</td><td>Guest OS da instância</td></tr><tr><td>Amazon RDS convencional</td><td>OS subjacente gerenciado</td></tr><tr><td>AWS Lambda managed runtime</td><td>OS subjacente gerenciado</td></tr></tbody></table><p>Como a responsabilidade muda?</p>",
+      "answer": "<p>No <strong>EC2</strong>, o cliente mantém o guest OS. No <strong>RDS convencional</strong> e no <strong>Lambda com managed runtime</strong>, a AWS mantém o OS subjacente.</p><p>A diferença decorre de quem administra essa camada. Ela não transfere a segurança do código e dos dados do cliente.</p>",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "O código continua sendo seu",
+      "prompt": "O código de uma aplicação foi escrito pelo cliente. Hospedá-lo em EC2, usar RDS como banco ou executá-lo em Lambda muda quem corrige seus bugs?",
+      "answer": "Não. Nos três casos, o cliente continua responsável pelo código que controla. O RDS gerencia o banco usado pela aplicação, não a lógica externa escrita pela empresa.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Perguntar sobre patches",
+      "prompt": "Por que a pergunta «quem instala os patches na AWS?» é insuficiente para comparar EC2, RDS e Lambda?",
+      "answer": "Porque falta identificar serviço, camada e modalidade. Patches de host, guest OS, mecanismo de banco, runtime e bibliotecas do cliente podem caber a partes diferentes.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma identidade nos três serviços",
+      "prompt": "Quem define os acessos autorizados do workload do cliente ao usar EC2, RDS ou Lambda?",
+      "answer": "O cliente. Os mecanismos variam entre IAM, permissões do banco e configurações do serviço, mas a decisão de quem deve acessar os recursos da empresa não desaparece.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Dados em três destinos",
+      "prompt": "Ao trocar EC2 por RDS ou Lambda, a empresa transfere à AWS a decisão sobre quais dados são confidenciais?",
+      "answer": "Não. Classificar e proteger seus dados conforme as necessidades do negócio continua sendo tarefa do cliente, mesmo quando a AWS assume mais camadas operacionais.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Quanto mais abstração?",
+      "prompt": "Qual relação existe entre o nível de abstração de um serviço e o trabalho operacional do cliente?",
+      "answer": "Em geral, maior abstração transfere mais administração de infraestrutura ao provedor. O cliente mantém responsabilidades nas camadas que continua controlando, especialmente dados, acessos e conteúdo da aplicação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "IaaS e serviços gerenciados",
+      "prompt": "Como IaaS, uma plataforma de banco gerenciada e serverless ajudam a prever responsabilidades sem substituir a análise do serviço?",
+      "answer": "Indicam quanto da plataforma costuma ser delegado: EC2 deixa o guest OS com o cliente, RDS convencional gerencia o banco e seu OS, e Lambda delega servidores de funções. A configuração e a modalidade ainda precisam ser verificadas.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Gerenciado não é irrestrito",
+      "prompt": "Encontre o erro: «RDS e Lambda são gerenciados; por isso posso dispensar revisão de acesso e proteção de dados.»",
+      "answer": "Essas tarefas continuam com o cliente. Gerenciamento de componentes operacionais não elimina a necessidade de configurar acessos nem de proteger os dados da organização.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Menos administração de servidores",
+      "prompt": "Para executar código como funções sem administrar instâncias e seu OS, qual opção entre EC2 e Lambda transfere esse trabalho à AWS?",
+      "answer": "AWS Lambda. Ele abstrai a operação dos servidores da função; a empresa ainda mantém seu código, suas dependências e as permissões do workload.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma mudança que não corrige tudo",
+      "prompt": "Uma empresa migrou de EC2 para um serviço gerenciado para reduzir manutenção. Por que uma política de acesso excessiva pode continuar perigosa após a migração?",
+      "answer": "Porque mudar quem opera a infraestrutura não corrige necessariamente as autorizações definidas pelo cliente. Ele deve revisar os acessos no novo serviço de acordo com o menor privilégio.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-8",
+        "comparacao"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/8. Comparação entre EC2, RDS e Lambda"
+      ]
+    }
+  ]
+}

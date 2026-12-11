@@ -1,0 +1,135 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "O significado de compartilhar",
+      "prompt": "O que significa dizer que Patch Management é um controle compartilhado?",
+      "answer": "AWS e cliente aplicam esse controle em camadas que administram. Isso não significa que ambos instalem o mesmo patch no mesmo componente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-4",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/4. Responsabilidades compartilhadas entre AWS e cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Mesmo controle, outra camada",
+      "prompt": "Em uma aplicação no Amazon EC2, como se divide Patch Management entre a AWS e o cliente?",
+      "answer": "A AWS corrige componentes da infraestrutura que opera; o cliente corrige o guest operating system e as aplicações que administra. Cada parte atua em sua camada.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-4",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/4. Responsabilidades compartilhadas entre AWS e cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Duas configurações",
+      "prompt": "Como Configuration Management pode ser compartilhado se uma empresa controla apenas sua aplicação e seus recursos AWS?",
+      "answer": "A AWS configura a infraestrutura que opera, enquanto o cliente configura seus recursos e aplicações. O controle existe dos dois lados, com objetos e responsabilidades distintos.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-4",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/4. Responsabilidades compartilhadas entre AWS e cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Treinamento dos times",
+      "prompt": "Quem deve treinar os funcionários do cliente em práticas de segurança, dentro de Awareness and Training?",
+      "answer": "O cliente. A AWS treina seus próprios funcionários; cada organização prepara as pessoas que atuam sob sua gestão.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-4",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/4. Responsabilidades compartilhadas entre AWS e cliente"
+      ]
+    },
+    {
+      "templateId": "cloze",
+      "title": "Tipos de controle",
+      "prompt": "Um controle físico do data center AWS aproveitado pelo cliente é {{c1::herdado}}; a revisão das regras de acesso definidas pelo cliente é {{c2::específica do cliente}}.",
+      "answer": "O primeiro é executado pelo provedor e aproveitado pelo consumidor. O segundo depende da configuração e do uso que o cliente administra.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-4",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/4. Responsabilidades compartilhadas entre AWS e cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Classificar o treinamento",
+      "prompt": "O treinamento de segurança realizado separadamente pela AWS e por uma empresa cliente é exemplo de qual categoria de controle?",
+      "answer": "Controle compartilhado. As duas organizações implementam treinamento para suas próprias equipes, em vez de uma delas treinar automaticamente todos os funcionários da outra.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-4",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/4. Responsabilidades compartilhadas entre AWS e cliente"
+      ]
+    },
+    {
+      "templateId": "error",
+      "title": "Um equívoco de execução",
+      "prompt": "Encontre o erro: «Como Patch Management é compartilhado, a AWS também instala os patches da aplicação que administro no Amazon EC2.»",
+      "answer": "Compartilhar a categoria do controle não transfere a execução em todas as camadas. Os patches da aplicação administrada pelo cliente continuam sendo responsabilidade dele.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-4",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/4. Responsabilidades compartilhadas entre AWS e cliente"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Escolher a categoria",
+      "prompt": "Uma empresa define os acessos autorizados aos seus dados na nuvem. Esse é um controle herdado do provedor ou específico do cliente?",
+      "answer": "Específico do cliente. A definição dos acessos depende das necessidades do negócio e deve ser configurada pela própria organização.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-4",
+        "controles"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/4. Responsabilidades compartilhadas entre AWS e cliente"
+      ]
+    }
+  ]
+}

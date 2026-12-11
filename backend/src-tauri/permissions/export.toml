@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "export-json"
+description = "Exportar JSON somente para um destino escolhido no seletor nativo."
+commands.allow = ["export_json"]

@@ -1,0 +1,927 @@
+{
+  "source": "aws-cloud-practioner-1.md",
+  "collection": "aws-cloud-practioner/dominio 2",
+  "sections": [
+    {
+      "number": 1,
+      "name": "Fundamentos do modelo de responsabilidade compartilhada",
+      "file": "01.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "Um modelo para dividir tarefas",
+          "sourceObjectives": [
+            1,
+            8
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Por que dividir a segurança?",
+          "sourceObjectives": [
+            2
+          ]
+        },
+        {
+          "position": 3,
+          "title": "As duas perspectivas",
+          "sourceObjectives": [
+            3
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Infraestrutura e utilização",
+          "sourceObjectives": [
+            4
+          ]
+        },
+        {
+          "position": 5,
+          "title": "A conta não se protege sozinha",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Operação delegada",
+          "sourceObjectives": [
+            7
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Segurança e obrigações",
+          "sourceObjectives": [
+            6
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Troca de serviço",
+          "sourceObjectives": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Responsabilidades exclusivas da AWS",
+      "file": "02.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "Uma visita ao data center",
+          "sourceObjectives": [
+            1,
+            2
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Falha em uma peça",
+          "sourceObjectives": [
+            3,
+            4
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Rede física ou regra lógica?",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Region e Availability Zone",
+          "sourceObjectives": [
+            6,
+            7
+          ]
+        },
+        {
+          "position": 5,
+          "title": "A camada entre host e instância",
+          "sourceObjectives": [
+            8
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Dois sistemas operacionais",
+          "sourceObjectives": [
+            9,
+            10
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Infraestrutura e aplicação",
+          "sourceObjectives": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Responsabilidades exclusivas do cliente",
+      "file": "03.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "Quem conhece os dados?",
+          "sourceObjectives": [
+            1,
+            2
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Permissões de trabalho",
+          "sourceObjectives": [
+            3,
+            10
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Acesso suficiente",
+          "sourceObjectives": [
+            4
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Uma credencial vazou",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 5,
+          "title": "A identidade mais poderosa",
+          "sourceObjectives": [
+            6
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Além da senha",
+          "sourceObjectives": [
+            7
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Uma porta aberta",
+          "sourceObjectives": [
+            8,
+            9
+          ]
+        },
+        {
+          "position": 8,
+          "title": "O código que a empresa escreveu",
+          "sourceObjectives": [
+            11
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Configuração insegura",
+          "sourceObjectives": [
+            12,
+            15
+          ]
+        },
+        {
+          "position": 10,
+          "title": "Criptografia e controle",
+          "sourceObjectives": [
+            13
+          ]
+        },
+        {
+          "position": 11,
+          "title": "O que recuperar?",
+          "sourceObjectives": [
+            14
+          ]
+        },
+        {
+          "position": 12,
+          "title": "Os dados têm regras",
+          "sourceObjectives": [
+            16
+          ]
+        },
+        {
+          "position": 13,
+          "title": "Delegar a operação",
+          "sourceObjectives": [
+            1,
+            3,
+            15
+          ]
+        },
+        {
+          "position": 14,
+          "title": "Decisão de armazenamento",
+          "sourceObjectives": [
+            1,
+            2,
+            10,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Responsabilidades compartilhadas entre AWS e cliente",
+      "file": "04.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "O significado de compartilhar",
+          "sourceObjectives": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Mesmo controle, outra camada",
+          "sourceObjectives": [
+            3
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Duas configurações",
+          "sourceObjectives": [
+            4
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Treinamento dos times",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Tipos de controle",
+          "sourceObjectives": [
+            6,
+            7
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Classificar o treinamento",
+          "sourceObjectives": [
+            1,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Um equívoco de execução",
+          "sourceObjectives": [
+            2,
+            3
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Escolher a categoria",
+          "sourceObjectives": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Responsabilidade compartilhada no Amazon EC2",
+      "file": "05.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "O que uma instância oferece?",
+          "sourceObjectives": [
+            1,
+            2
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Abaixo da instância",
+          "sourceObjectives": [
+            3,
+            4
+          ]
+        },
+        {
+          "position": 3,
+          "title": "A camada que você administra",
+          "sourceObjectives": [
+            5,
+            6
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Um pacote sem correções",
+          "sourceObjectives": [
+            7
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Autorização na aplicação",
+          "sourceObjectives": [
+            8
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Filtrar conexões",
+          "sourceObjectives": [
+            9
+          ]
+        },
+        {
+          "position": 7,
+          "title": "A identidade da instância",
+          "sourceObjectives": [
+            10
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Os volumes e suas chaves",
+          "sourceObjectives": [
+            11
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Persistir não basta",
+          "sourceObjectives": [
+            12,
+            13
+          ]
+        },
+        {
+          "position": 10,
+          "title": "Uma instância comprometida",
+          "sourceObjectives": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Responsabilidade compartilhada no Amazon RDS",
+      "file": "06.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "Delegar a operação do banco",
+          "sourceObjectives": [
+            1,
+            2
+          ]
+        },
+        {
+          "position": 2,
+          "title": "A plataforma do RDS",
+          "sourceObjectives": [
+            3,
+            4
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Manutenção com condições",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Modalidade importa",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Dentro do banco",
+          "sourceObjectives": [
+            6,
+            7
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Conexão ao RDS",
+          "sourceObjectives": [
+            8,
+            9
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Criptografia no banco",
+          "sourceObjectives": [
+            10
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Reter por quanto tempo?",
+          "sourceObjectives": [
+            11,
+            12
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Executar e decidir",
+          "sourceObjectives": [
+            11,
+            12
+          ]
+        },
+        {
+          "position": 10,
+          "title": "Patches: duas implantações",
+          "sourceObjectives": [
+            13
+          ]
+        },
+        {
+          "position": 11,
+          "title": "Acesso indevido ao banco",
+          "sourceObjectives": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Responsabilidade compartilhada no AWS Lambda",
+      "file": "07.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "O sentido de serverless",
+          "sourceObjectives": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Abaixo do código",
+          "sourceObjectives": [
+            4
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Um runtime com atualização automática",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Quando atualizar a função importa",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Uma versão fixada",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Uma imagem de função",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Lógica da função",
+          "sourceObjectives": [
+            6
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Biblioteca do pacote",
+          "sourceObjectives": [
+            7,
+            12
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Permissões para executar",
+          "sourceObjectives": [
+            9
+          ]
+        },
+        {
+          "position": 10,
+          "title": "A configuração também é trabalho",
+          "sourceObjectives": [
+            8
+          ]
+        },
+        {
+          "position": 11,
+          "title": "Segredos da função",
+          "sourceObjectives": [
+            10,
+            11
+          ]
+        },
+        {
+          "position": 12,
+          "title": "O que mudou com serverless?",
+          "sourceObjectives": [
+            13,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "position": 13,
+          "title": "Uma afirmação ampla demais",
+          "sourceObjectives": [
+            5,
+            7,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Comparação entre EC2, RDS e Lambda",
+      "file": "08.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "Quem administra o OS?",
+          "sourceObjectives": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "position": 2,
+          "title": "O código continua sendo seu",
+          "sourceObjectives": [
+            4
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Perguntar sobre patches",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Uma identidade nos três serviços",
+          "sourceObjectives": [
+            6
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Dados em três destinos",
+          "sourceObjectives": [
+            7
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Quanto mais abstração?",
+          "sourceObjectives": [
+            8
+          ]
+        },
+        {
+          "position": 7,
+          "title": "IaaS e serviços gerenciados",
+          "sourceObjectives": [
+            9
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Gerenciado não é irrestrito",
+          "sourceObjectives": [
+            10
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Menos administração de servidores",
+          "sourceObjectives": [
+            11
+          ]
+        },
+        {
+          "position": 10,
+          "title": "Uma mudança que não corrige tudo",
+          "sourceObjectives": [
+            2,
+            6,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Aplicação do modelo em outros serviços AWS",
+      "file": "09.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "A infraestrutura do S3",
+          "sourceObjectives": [
+            1
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Permissões de objetos",
+          "sourceObjectives": [
+            2
+          ]
+        },
+        {
+          "position": 3,
+          "title": "O papel da bucket policy",
+          "sourceObjectives": [
+            3
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Público por acidente",
+          "sourceObjectives": [
+            4
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Qual objeto exige proteção?",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Criptografar não resolve autorização",
+          "sourceObjectives": [
+            6,
+            2
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Uma tabela sem servidor próprio",
+          "sourceObjectives": [
+            7
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Os dados da tabela",
+          "sourceObjectives": [
+            8
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Acesso à tabela",
+          "sourceObjectives": [
+            9
+          ]
+        },
+        {
+          "position": 10,
+          "title": "O banco e a aplicação",
+          "sourceObjectives": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Segurança e conformidade no modelo compartilhado",
+      "file": "10.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "Dois objetivos relacionados",
+          "sourceObjectives": [
+            1
+          ]
+        },
+        {
+          "position": 2,
+          "title": "O alcance de uma certificação",
+          "sourceObjectives": [
+            2
+          ]
+        },
+        {
+          "position": 3,
+          "title": "A aplicação da empresa",
+          "sourceObjectives": [
+            3
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Uma conclusão inválida",
+          "sourceObjectives": [
+            4
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Um controle aproveitado",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Onde buscar evidências do provedor?",
+          "sourceObjectives": [
+            6
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Dados e localização",
+          "sourceObjectives": [
+            7
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Demonstrar o que foi feito",
+          "sourceObjectives": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name": "Cenários práticos e questões situacionais",
+      "file": "11.json",
+      "cards": [
+        {
+          "position": 1,
+          "title": "Cenário 01 · Vulnerabilidade na instância",
+          "sourceObjectives": [
+            1
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Cenário 02 · Equipamento físico",
+          "sourceObjectives": [
+            2
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Cenário 03 · Documento exposto",
+          "sourceObjectives": [
+            3
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Cenário 04 · Código de função",
+          "sourceObjectives": [
+            4
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Cenário 05 · Privilégios excessivos",
+          "sourceObjectives": [
+            5
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Cenário 06 · Virtualização",
+          "sourceObjectives": [
+            6
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Cenário 07 · Credencial do banco",
+          "sourceObjectives": [
+            7
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Cenário 08 · Linux desatualizado",
+          "sourceObjectives": [
+            8
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Cenário 09 · Dados e IAM",
+          "sourceObjectives": [
+            9
+          ]
+        },
+        {
+          "position": 10,
+          "title": "Cenário 10 · Proteção exigida",
+          "sourceObjectives": [
+            10
+          ]
+        },
+        {
+          "position": 11,
+          "title": "Cenário 11 · Dependência empacotada",
+          "sourceObjectives": [
+            11
+          ]
+        },
+        {
+          "position": 12,
+          "title": "Cenário 12 · Acesso no RDS",
+          "sourceObjectives": [
+            12
+          ]
+        },
+        {
+          "position": 13,
+          "title": "Cenário 13 · Migrar o banco",
+          "sourceObjectives": [
+            13
+          ]
+        },
+        {
+          "position": 14,
+          "title": "Cenário 14 · Migrar a aplicação",
+          "sourceObjectives": [
+            14
+          ]
+        },
+        {
+          "position": 15,
+          "title": "Cenário 15 · Infraestrutura certificada",
+          "sourceObjectives": [
+            15
+          ]
+        }
+      ]
+    }
+  ]
+}

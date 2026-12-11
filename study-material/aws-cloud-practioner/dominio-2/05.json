@@ -1,0 +1,167 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    {
+      "templateId": "basic",
+      "title": "O que uma instância oferece?",
+      "prompt": "Por que Amazon EC2 é classificado como Infrastructure as a Service (IaaS), e o que isso implica para o cliente?",
+      "answer": "Ele oferece capacidade de infraestrutura na qual o cliente administra o sistema operacional convidado e os softwares instalados. A AWS opera as camadas físicas e de virtualização.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Abaixo da instância",
+      "prompt": "No Amazon EC2, quem mantém o hardware físico e o hypervisor que sustentam a instância?",
+      "answer": "A AWS. Esses componentes pertencem à infraestrutura do serviço, abaixo do guest operating system administrado pelo cliente.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "cloze",
+      "title": "A camada que você administra",
+      "prompt": "No Amazon EC2, os patches do guest operating system são responsabilidade do {{c1::cliente}}.",
+      "answer": "O cliente administra o sistema operacional da instância e deve manter seus patches. Isso é diferente do host físico e do hypervisor, mantidos pela AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Um pacote sem correções",
+      "prompt": "Uma instância EC2 usa um servidor web instalado pela equipe, cuja versão contém uma vulnerabilidade. Quem precisa atualizar esse software?",
+      "answer": "O cliente, por meio da equipe que administra a instância. Instalação e manutenção desse software fazem parte da camada de aplicação sob seu controle.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Autorização na aplicação",
+      "prompt": "Uma aplicação no EC2 permite que um usuário visualize dados de outro por falha no código. Essa correção pertence à AWS?",
+      "answer": "Não; pertence ao cliente. O erro está no código da aplicação que ele desenvolve e opera, não no hardware que a AWS fornece.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Filtrar conexões",
+      "prompt": "Uma instância EC2 deveria aceitar SSH só da rede administrativa. Quem define essa restrição no Security Group?",
+      "answer": "O cliente. Ele conhece a origem autorizada e configura as regras que limitam o acesso à instância.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "A identidade da instância",
+      "prompt": "Uma aplicação no EC2 precisa ler apenas um bucket S3. O que o cliente deve delimitar na IAM role da instância?",
+      "answer": "As ações e os recursos estritamente necessários para esse bucket. A AWS fornece roles e políticas, mas o cliente define o escopo das permissões do workload.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Os volumes e suas chaves",
+      "prompt": "Quem deve verificar se a configuração de criptografia dos volumes Amazon EBS atende aos requisitos da empresa?",
+      "answer": "O cliente. Ele escolhe e verifica a configuração e os acessos às chaves sob seu controle; a disponibilidade do mecanismo de criptografia não substitui essa decisão.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Persistir não basta",
+      "prompt": "Uma aplicação no EC2 grava dados importantes em disco. Quem define e testa a estratégia para recuperá-los após perda ou exclusão?",
+      "answer": "O cliente. Proteger os dados inclui planejar e testar backups e recuperação, pois a operação da infraestrutura não substitui uma estratégia da aplicação.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    },
+    {
+      "templateId": "basic",
+      "title": "Uma instância comprometida",
+      "prompt": "Um invasor explorou um guest OS sem patches em EC2. Que camada deve orientar a atribuição da correção inicial?",
+      "answer": "A camada do guest OS, administrada pelo cliente. Ele deve tratar o comprometimento e aplicar as correções; não se trata de um patch do host físico da AWS.",
+      "css": "",
+      "tags": [
+        "aws",
+        "shared-responsibility",
+        "secao-5",
+        "ec2"
+      ],
+      "collections": [
+        "aws-cloud-practioner/dominio 2/5. Responsabilidade compartilhada no Amazon EC2"
+      ]
+    }
+  ]
+}

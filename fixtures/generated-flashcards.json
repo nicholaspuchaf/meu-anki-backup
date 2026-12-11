@@ -1,0 +1,11 @@
+{
+  "format": "meu-anki-flashcards",
+  "version": 1,
+  "templateRevision": "1",
+  "cards": [
+    { "templateId": "basic", "title": "Movimento de uma String", "prompt": "Por que uma String não pode ser usada pela variável anterior após um movimento?", "answer": "A propriedade foi transferida. A variável anterior deixa de ser válida, evitando dois donos do mesmo valor.", "css": "", "tags": ["rust"], "collections": ["Programação/Rust/Ownership"] },
+    { "templateId": "cloze", "title": "Busca binária: condições", "prompt": "Uma busca binária exige dados {{c1::ordenados}}; em um vetor, o pior caso usa {{c2::O(log n)}} comparações.", "answer": "A ordenação permite descartar metade dos candidatos a cada comparação.", "css": "", "tags": ["algoritmos"], "collections": ["Programação/Algoritmos"] },
+    { "templateId": "error", "title": "Busca linear: diagnóstico", "prompt": "Encontre o erro: buscar um valor em uma lista não ordenada sempre leva O(1).", "answer": "Isso pode ocorrer no melhor caso. No pior caso, é necessário verificar n elementos, portanto O(n).", "css": "", "tags": ["algoritmos"], "collections": ["Programação/Algoritmos"] },
+    { "templateId": "html", "title": "Busca binária: decisão", "prompt": "<p>Os dados estão desordenados e haverá uma única busca. É obrigatório ordenar antes de buscar?</p>", "answer": "<p>Não. Uma busca linear funciona sem ordenar, com custo <strong>O(n)</strong> no pior caso. Ordenar apenas para essa busca pode custar mais.</p>", "css": "p { max-width: 60ch; margin-inline: auto; }", "tags": ["algoritmos"], "collections": ["Programação/Algoritmos"] }
+  ]
+}

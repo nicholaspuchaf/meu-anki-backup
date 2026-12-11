@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "revision": 1,
+  "notes": [
+    {
+      "id": "note-1",
+      "kind": "basic",
+      "title": "Ownership",
+      "prompt": "Quantos donos um valor tem?",
+      "answer": "Um único dono.",
+      "css": "",
+      "tags": [
+        "rust"
+      ],
+      "collection": "Rust",
+      "createdAt": "2026-10-25T12:00:00.000Z",
+      "updatedAt": "2026-10-25T12:00:00.000Z",
+      "collections": [
+        "Rust"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "note-1:front",
+      "noteId": "note-1",
+      "variant": "front",
+      "suspended": false,
+      "schedule": {
+        "due": "2026-10-26T12:00:00.000Z",
+        "stability": 1,
+        "difficulty": 5,
+        "elapsed_days": 0,
+        "scheduled_days": 1,
+        "learning_steps": 0,
+        "reps": 1,
+        "lapses": 0,
+        "state": 2,
+        "last_review": "2026-10-25T12:00:00.000Z"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-1",
+      "cardId": "note-1:front",
+      "reviewedAt": "2026-10-25T12:00:00.000Z",
+      "rating": 3,
+      "before": {
+        "due": "2026-10-25T12:00:00.000Z",
+        "stability": 0,
+        "difficulty": 0,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 0,
+        "reps": 0,
+        "lapses": 0,
+        "state": 0
+      },
+      "after": {
+        "due": "2026-10-26T12:00:00.000Z",
+        "stability": 1,
+        "difficulty": 5,
+        "elapsed_days": 0,
+        "scheduled_days": 1,
+        "learning_steps": 0,
+        "reps": 1,
+        "lapses": 0,
+        "state": 2,
+        "last_review": "2026-10-25T12:00:00.000Z"
+      },
+      "scheduler": "ts-fsrs@5.4.2",
+      "parameters": {
+        "request_retention": 0.9
+      }
+    }
+  ],
+  "tags": [
+    "rust"
+  ],
+  "collections": [
+    "Rust"
+  ]
+}

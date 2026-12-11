@@ -1,0 +1,7 @@
+{
+  "identifier": "main",
+  "description": "Permissões locais da janela principal. Cartões não têm acesso ao IPC.",
+  "windows": ["main"],
+  "local": true,
+  "permissions": ["core:default", "library-access", "export-json"]
+}
